@@ -1,0 +1,454 @@
+{
+  "說明": "東京旅遊達人 景點資料。每筆景點一個物件。verified 是查證日期；confidence：official＝官方或東京觀光官網、secondary＝可靠的旅遊網站、unverified＝依店家而異，未能從官方查到統一時間。",
+  "updated": "2026-12-13",
+  "areas": [
+    "新宿",
+    "澀谷・原宿",
+    "淺草・押上",
+    "上野",
+    "築地",
+    "銀座",
+    "麻布・六本木",
+    "台場",
+    "東京車站",
+    "本鄉",
+    "舞濱（千葉）"
+  ],
+  "categories": [
+    "美食",
+    "購物",
+    "寺廟神社",
+    "免費景點",
+    "展望台",
+    "公園",
+    "主題樂園"
+  ],
+  "spots": [
+    {
+      "id": "sensoji",
+      "name": "淺草寺",
+      "name_ja": "浅草寺",
+      "area": "淺草・押上",
+      "categories": [
+        "寺廟神社",
+        "免費景點"
+      ],
+      "summary": "東京最古老的寺院，從雷門走過仲見世通商店街到本堂，是第一次來東京必訪的經典路線。",
+      "hours": "本堂 6:00–17:00（10月至3月 6:30 開門）；寺院境內全天開放",
+      "price": "免費",
+      "closed": "無休",
+      "station": "淺草站（東京 Metro 銀座線、都營淺草線）",
+      "verified": "2026-12-13",
+      "confidence": "secondary",
+      "source": "https://www.japan-guide.com/e/e3001.html",
+      "map_query": "浅草寺"
+    },
+    {
+      "id": "skytree",
+      "name": "東京晴空塔",
+      "name_ja": "東京スカイツリー",
+      "area": "淺草・押上",
+      "categories": [
+        "展望台"
+      ],
+      "summary": "634 公尺高的電波塔，350 公尺的天望甲板可以眺望整個東京，天氣好時看得到富士山。",
+      "hours": "10:00–22:00（週日及國定假日 9:00 開門），最後入場 21:00",
+      "price": "天望甲板成人 ¥1,800–2,300（平日或假日、預購或當日價格不同）；加天望迴廊 ¥2,700–3,400",
+      "closed": "無定休",
+      "station": "押上站、東京晴空塔站",
+      "verified": "2026-12-13",
+      "confidence": "secondary",
+      "note": "票價取自旅遊網站 2026 年 6 月的整理，出發前請到官網再確認。",
+      "source": "https://tokyocheapo.com/entertainment/sightseeing/tokyo-skytree/",
+      "map_query": "東京スカイツリー"
+    },
+    {
+      "id": "tocho",
+      "name": "東京都廳展望室",
+      "name_ja": "東京都庁展望室",
+      "area": "新宿",
+      "categories": [
+        "免費景點",
+        "展望台"
+      ],
+      "summary": "東京都政府大樓 45 樓的免費展望室，高約 202 公尺，夜景也很漂亮，是省錢旅客的首選。",
+      "hours": "9:30–22:00，最後入場 21:30",
+      "price": "免費",
+      "closed": "南展望室每月第 1、3 個週二；北展望室每月第 2、4 個週一；新年假期及大樓檢修日",
+      "station": "都廳前站（都營大江戶線）A4 出口步行 1 分",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "source": "https://www.gotokyo.org/en/spot/74/index.html",
+      "map_query": "東京都庁展望室"
+    },
+    {
+      "id": "gyoen",
+      "name": "新宿御苑",
+      "name_ja": "新宿御苑",
+      "area": "新宿",
+      "categories": [
+        "公園"
+      ],
+      "summary": "融合日式、英式、法式庭園的大公園，春天賞櫻、秋天賞楓，在新宿市中心就能散步放鬆。",
+      "hours": "10月1日至3月14日 9:00–16:30；3月15日至9月30日 9:00–18:00；6月11日至7月31日 9:00–19:00（最後入場皆為閉園前 30 分）",
+      "price": "成人 ¥500",
+      "closed": "週一（遇假日改隔天平日）、12月29日至1月3日；櫻花季與菊花展期間無休",
+      "station": "新宿御苑前站（東京 Metro 丸之內線）",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "source": "https://policies.env.go.jp/national-garden/shinjukugyoen/english/guide/information/",
+      "map_query": "新宿御苑"
+    },
+    {
+      "id": "omoide",
+      "name": "回憶橫丁",
+      "name_ja": "思い出横丁",
+      "area": "新宿",
+      "categories": [
+        "美食"
+      ],
+      "summary": "新宿站旁昭和風格的小巷，擠滿烤串、居酒屋小店，晚上氣氛最熱鬧。",
+      "hours": "依店家而異，多數從傍晚營業到深夜",
+      "price": "依店家而異",
+      "closed": "依店家而異",
+      "station": "新宿站西口步行約 2 分",
+      "verified": "2026-12-13",
+      "confidence": "unverified",
+      "note": "東京觀光官網沒有列出統一營業時間，請以各店家為準。部分小店只收現金。",
+      "source": "https://www.gotokyo.org/en/spot/63/index.html",
+      "map_query": "思い出横丁"
+    },
+    {
+      "id": "scramble",
+      "name": "澀谷十字路口",
+      "name_ja": "渋谷スクランブル交差点",
+      "area": "澀谷・原宿",
+      "categories": [
+        "免費景點"
+      ],
+      "summary": "一次綠燈數百人同時過馬路的世界知名路口，就在澀谷站八公口前，旁邊有忠犬八公像。",
+      "hours": "全天（公共道路）",
+      "price": "免費",
+      "closed": "無",
+      "station": "澀谷站八公口",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "這是公共道路，沒有營業時間與門票。",
+      "source": null,
+      "map_query": "渋谷スクランブル交差点"
+    },
+    {
+      "id": "shibuyasky",
+      "name": "SHIBUYA SKY 澀谷天空展望台",
+      "name_ja": "渋谷スカイ",
+      "area": "澀谷・原宿",
+      "categories": [
+        "展望台"
+      ],
+      "summary": "澀谷 SCRAMBLE SQUARE 頂樓的露天展望台，高 229 公尺，可以從正上方俯瞰澀谷十字路口。",
+      "hours": "10:00–22:30，最後入場 21:20（天候不佳時頂樓可能關閉）",
+      "price": "成人網路購票 ¥2,700（15點前）／¥3,400（15點後）；現場 ¥3,000／¥3,700",
+      "closed": "1月1日，另有不定期休館",
+      "station": "澀谷站直結",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "黃昏時段很熱門，建議提早網路預約。",
+      "source": "https://www.gotokyo.org/en/spot/1749/index.html",
+      "map_query": "SHIBUYA SKY"
+    },
+    {
+      "id": "meijijingu",
+      "name": "明治神宮",
+      "name_ja": "明治神宮",
+      "area": "澀谷・原宿",
+      "categories": [
+        "寺廟神社",
+        "免費景點"
+      ],
+      "summary": "被大片森林包圍的神社，走過巨大木造鳥居就能遠離都市喧囂，就在原宿站旁。",
+      "hours": "日出到日落，依月份不同；12月 6:40–16:00，1月 6:40–16:20",
+      "price": "免費",
+      "closed": "全年無休",
+      "station": "原宿站、明治神宮前站",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "新年參拜（1月1日至3日）人潮非常多。",
+      "source": "https://www.meijijingu.or.jp/en/visit/",
+      "map_query": "明治神宮"
+    },
+    {
+      "id": "takeshita",
+      "name": "竹下通",
+      "name_ja": "竹下通り",
+      "area": "澀谷・原宿",
+      "categories": [
+        "購物",
+        "美食"
+      ],
+      "summary": "原宿年輕潮流的代表街道，約 350 公尺長，滿是可愛雜貨、二手衣和可麗餅店。",
+      "hours": "依店家而異，多數約 10:00–20:00",
+      "price": "依店家而異",
+      "closed": "依店家而異",
+      "station": "原宿站竹下口步行即到",
+      "verified": "2026-12-13",
+      "confidence": "unverified",
+      "note": "週末下午人潮非常擁擠，平日上午比較好逛。",
+      "source": "https://www.gotokyo.org/en/spot/48/index.html",
+      "map_query": "竹下通り"
+    },
+    {
+      "id": "tsukiji",
+      "name": "築地場外市場",
+      "name_ja": "築地場外市場",
+      "area": "築地",
+      "categories": [
+        "美食",
+        "購物"
+      ],
+      "summary": "四百多間店的老字號市場，玉子燒、海鮮丼、烤扇貝邊走邊吃，也能買到廚具和乾貨。",
+      "hours": "依店家而異，官方建議 9:00–13:00 前往，多數店家傍晚前打烊",
+      "price": "依店家而異",
+      "closed": "週日、國定假日及部分週三許多店家休息",
+      "station": "築地市場站（都營大江戶線）、築地站（東京 Metro 日比谷線）",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "休市日以築地場外市場官網的行事曆為準。",
+      "source": "https://www.gotokyo.org/en/spot/65/index.html",
+      "map_query": "築地場外市場"
+    },
+    {
+      "id": "ameyoko",
+      "name": "阿美橫丁",
+      "name_ja": "アメ横商店街",
+      "area": "上野",
+      "categories": [
+        "購物",
+        "美食"
+      ],
+      "summary": "上野站到御徒町站之間鐵道高架旁的熱鬧商店街，乾貨、零食、藥妝、運動用品都便宜。",
+      "hours": "依店家而異，多數約 10:00–20:00",
+      "price": "依店家而異",
+      "closed": "依店家而異，部分店家週三休",
+      "station": "上野站、御徒町站",
+      "verified": "2026-12-13",
+      "confidence": "unverified",
+      "source": "https://www.gotokyo.org/en/spot/71/index.html",
+      "map_query": "アメ横商店街"
+    },
+    {
+      "id": "tokyotower",
+      "name": "東京鐵塔",
+      "name_ja": "東京タワー",
+      "area": "麻布・六本木",
+      "categories": [
+        "展望台"
+      ],
+      "summary": "1958 年完工的紅白色電波塔，是東京的代表地標，150 公尺的主甲板和 250 公尺的頂層甲板都能看夜景。",
+      "hours": "主甲板 9:00–23:00（最後入場 22:30）；頂層甲板導覽 9:00–22:45（最後入場 22:15）",
+      "price": "主甲板成人 ¥1,500；頂層甲板導覽成人網路 ¥3,300、現場 ¥3,500",
+      "closed": "無休",
+      "station": "赤羽橋站（都營大江戶線）步行約 5 分、神谷町站（東京 Metro 日比谷線）步行約 7 分",
+      "verified": "2026-12-13",
+      "confidence": "secondary",
+      "note": "票價取自旅遊網站 2026 年 11 月對照官網的整理；人多時最後入場可能提早。",
+      "source": "https://www.japan-travel-kit.com/guides/attractions/tokyo-tower-tickets",
+      "map_query": "東京タワー"
+    },
+    {
+      "id": "zojoji",
+      "name": "增上寺",
+      "name_ja": "増上寺",
+      "area": "麻布・六本木",
+      "categories": [
+        "寺廟神社",
+        "免費景點"
+      ],
+      "summary": "德川將軍家的菩提寺，就在東京鐵塔腳下，可以拍到古寺與鐵塔同框的經典畫面。",
+      "hours": "寺院境內可自由參觀；寶物展示室平日 11:00–15:00、週末及國定假日 10:00–16:00",
+      "price": "境內免費；寶物展示室成人 ¥700（加德川將軍家墓所共通券 ¥1,000）",
+      "closed": "寶物展示室週二休（遇國定假日照常開放）",
+      "station": "御成門站（都營三田線）步行約 3 分、芝公園站、大門站",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "正門三解脫門整修中，預計 2032 年 11 月完工。官網沒寫本堂開放時間，建議白天前往。",
+      "source": "https://zojoji.or.jp/en",
+      "map_query": "増上寺"
+    },
+    {
+      "id": "azabudai",
+      "name": "麻布台之丘 Sky Room 展望咖啡",
+      "name_ja": "麻布台ヒルズ スカイルーム",
+      "area": "麻布・六本木",
+      "categories": [
+        "展望台"
+      ],
+      "summary": "日本最高大樓麻布台之丘森 JP Tower 的高樓層咖啡廳，正面就是東京鐵塔，視野非常近。",
+      "hours": "依店家公告，約 9:00–21:00（資料說法不一，請以現場為準）",
+      "price": "入場費 ¥500 加點一杯飲料（2024 年資料）；只收電子支付或信用卡，不收現金",
+      "closed": "未查到固定公休",
+      "station": "神谷町站（東京 Metro 日比谷線）步行約 6 分",
+      "verified": "2026-12-13",
+      "confidence": "unverified",
+      "note": "33 樓 Sky Lobby 原本免費開放，2024 年 4 月 18 日起改為只限租戶與咖啡廳、餐廳的客人進入。費用與時間是 2024 年的資料，出發前請再確認。",
+      "source": "https://azabu-guide.jp/sky-room-cafe-lobby/",
+      "map_query": "麻布台ヒルズ 森JPタワー"
+    },
+    {
+      "id": "roppongihills",
+      "name": "六本木之丘展望台 東京城市景觀",
+      "name_ja": "六本木ヒルズ展望台 東京シティビュー",
+      "area": "麻布・六本木",
+      "categories": [
+        "展望台"
+      ],
+      "summary": "森大樓 52 樓的室內展望台，東京鐵塔就在眼前，同棟還有森美術館。",
+      "hours": "10:00–22:00，最後入場 21:30",
+      "price": "成人網路 ¥2,200、現場 ¥2,400",
+      "closed": "無定休（活動期間可能調整）",
+      "station": "六本木站（東京 Metro 日比谷線）直通、都營大江戶線步行約 4 分",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "11月13日至12月25日聖誕活動期間另有含一杯飲料的網路票 ¥2,700。",
+      "source": "https://art-view.roppongihills.com/en/info/",
+      "map_query": "東京シティビュー"
+    },
+    {
+      "id": "kabukicho",
+      "name": "歌舞伎町",
+      "name_ja": "歌舞伎町",
+      "area": "新宿",
+      "categories": [
+        "美食",
+        "免費景點"
+      ],
+      "summary": "新宿東口的不夜城，霓虹招牌、居酒屋、拉麵店密集，晚上來感受東京的夜生活氣氛。",
+      "hours": "街區全天開放，店家營業時間各異",
+      "price": "逛街免費",
+      "closed": "無",
+      "station": "新宿站東口步行約 5 分、西武新宿站",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "東京警視廳提醒：不要跟著街頭拉客的人進店，進店前先確認價格，避免被收高額費用。",
+      "source": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/safe_society/victim_of_crime/sakariba_topics.html",
+      "map_query": "歌舞伎町一番街"
+    },
+    {
+      "id": "godzilla",
+      "name": "哥吉拉頭像",
+      "name_ja": "ゴジラヘッド",
+      "area": "新宿",
+      "categories": [
+        "免費景點"
+      ],
+      "summary": "新宿東寶大樓 8 樓上方的真實尺寸哥吉拉頭，從歌舞伎町一番街一路走過去就能抬頭看到。",
+      "hours": "從街上抬頭看全天可見",
+      "price": "街上觀看免費；近距離看需入住 Hotel Gracery 或到 8 樓咖啡廳消費",
+      "closed": "無",
+      "station": "新宿站東口步行約 5 分",
+      "verified": "2026-12-13",
+      "confidence": "unverified",
+      "note": "8 樓露台有一段時間暫停開放，能不能上去要看飯店最新公告。",
+      "source": "https://www.timeout.com/tokyo/news/heres-how-you-can-see-the-godzilla-in-shinjuku-up-close-072723",
+      "map_query": "ゴジラヘッド 新宿東宝ビル"
+    },
+    {
+      "id": "ginza",
+      "name": "銀座",
+      "name_ja": "銀座",
+      "area": "銀座",
+      "categories": [
+        "購物",
+        "免費景點"
+      ],
+      "summary": "東京最高級的購物區，有 GINZA SIX、三越、和光等百貨老店；週末中央通變成步行者天國，可以在馬路中間散步。",
+      "hours": "店家多數約 10:00/11:00–20:00；步行者天國週末及國定假日中午起，4月至9月到 18:00、10月至3月到 17:00",
+      "price": "逛街免費",
+      "closed": "步行者天國遇強風或大雪會取消",
+      "station": "銀座站（東京 Metro 銀座線、丸之內線、日比谷線）、JR 有樂町站",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "店家營業時間依各店而異。",
+      "source": "https://www.ginza.jp/en/?p=5006",
+      "map_query": "銀座 中央通り"
+    },
+    {
+      "id": "odaiba",
+      "name": "台場海濱公園",
+      "name_ja": "お台場海浜公園",
+      "area": "台場",
+      "categories": [
+        "公園",
+        "免費景點"
+      ],
+      "summary": "東京灣邊的人工沙灘公園，可以看彩虹大橋和自由女神像複製品，傍晚到晚上的夜景特別漂亮。",
+      "hours": "公園全天開放（官網未列營業時間）",
+      "price": "免費",
+      "closed": "未查到公休",
+      "station": "百合海鷗號台場海濱公園站步行約 5 分",
+      "verified": "2026-12-13",
+      "confidence": "unverified",
+      "note": "以前很有名的台場獨角獸鋼彈立像已在 2026 年 8 月底撤展，現在看不到了。",
+      "source": "https://www.gotokyo.org/en/spot/39/index.html",
+      "map_query": "お台場海浜公園"
+    },
+    {
+      "id": "disney",
+      "name": "東京迪士尼度假區",
+      "name_ja": "東京ディズニーリゾート",
+      "area": "舞濱（千葉）",
+      "categories": [
+        "主題樂園"
+      ],
+      "summary": "包含東京迪士尼樂園與東京迪士尼海洋兩座園區。注意：它其實在千葉縣浦安市舞濱，不在東京都內。",
+      "hours": "依日期不同，請看官網每日開園時間",
+      "price": "一日護照成人 ¥10,900–12,400（2026年12月，依日期浮動）",
+      "closed": "無休（門票可能售完）",
+      "station": "JR 京葉線舞濱站，從東京站搭車約 15 分",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "門票採日期指定制，每天 14:00 開賣兩個月後同一天的票，熱門日期會售完，請提早網路購票。",
+      "source": "https://www.tokyodisneyresort.jp/en/ticket/index/202612/",
+      "map_query": "東京ディズニーリゾート"
+    },
+    {
+      "id": "tokyostation",
+      "name": "東京車站",
+      "name_ja": "東京駅",
+      "area": "東京車站",
+      "categories": [
+        "免費景點",
+        "購物",
+        "美食"
+      ],
+      "summary": "丸之內側的紅磚車站建築已修復回 1914 年的原貌，站內有 GRANSTA 鐵路便當和伴手禮、一番街的東京動漫人物街。",
+      "hours": "車站建築外觀全天可看；站內商店多數約 8:00–22:00，依店家而異",
+      "price": "參觀免費",
+      "closed": "無",
+      "station": "JR 各線、東京 Metro 丸之內線東京站",
+      "verified": "2026-12-13",
+      "confidence": "secondary",
+      "note": "商店營業時間未從官方查到統一資料。拍紅磚站房的好位置是丸之內站前廣場。",
+      "source": "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-station-and-marunouchi/index.html",
+      "map_query": "東京駅 丸の内駅舎"
+    },
+    {
+      "id": "utokyo",
+      "name": "東京大學本鄉校區",
+      "name_ja": "東京大学 本郷キャンパス",
+      "area": "本鄉",
+      "categories": [
+        "免費景點"
+      ],
+      "summary": "日本第一學府，可以看朱紅色的赤門、安田講堂和銀杏大道，11月下旬到12月初銀杏轉黃最漂亮。",
+      "hours": "正門平日 7:00–18:00；週末及國定假日正門關閉，旁邊小門 7:00–24:30 可進出",
+      "price": "免費",
+      "closed": "入學考試日禁止進入",
+      "station": "本鄉三丁目站（東京 Metro 丸之內線、都營大江戶線）、東大前站（東京 Metro 南北線）",
+      "verified": "2026-12-13",
+      "confidence": "official",
+      "note": "校方規定：保持安靜、不可進入教學大樓、照片影片僅限個人使用，不可公開上傳到網路或媒體；11:30–13:30 學生餐廳不開放外人。",
+      "source": "https://www.u-tokyo.ac.jp/en/general/visit_campuses.html",
+      "map_query": "東京大学 赤門"
+    }
+  ]
+}

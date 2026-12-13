@@ -1,0 +1,50 @@
+{
+  "說明": "東京旅遊達人 實用資訊。每個項目都有查證日期 verified 與可信度 confidence：official＝官方網站、secondary＝可靠旅遊網站整理。",
+  "updated": "2026-12-13",
+  "sections": [
+    {
+      "id": "emergency",
+      "title": "緊急電話",
+      "intro": "存到手機通訊錄。日本手機或公共電話都能直接撥打 110、119。",
+      "items": [
+        {"title": "警察", "phone": "110", "body": "遇到犯罪、竊盜、交通事故時撥打。", "verified": "2026-12-13", "confidence": "official", "source": "https://www.japan.travel/en/plan/hotline/"},
+        {"title": "火災、救護車", "phone": "119", "body": "火災、急病或受傷需要救護車時撥打。", "verified": "2026-12-13", "confidence": "official", "source": "https://www.japan.travel/en/plan/hotline/"},
+        {"title": "Japan Visitor Hotline 訪日旅客熱線", "phone": "050-3816-2787", "body": "日本觀光局的 24 小時全年無休熱線，有中文服務。生病、遇到災害或不知道該怎麼辦時都可以打。從海外撥打為 +81-50-3816-2787。", "verified": "2026-12-13", "confidence": "official", "source": "https://www.japan.travel/en/plan/hotline/"},
+        {"title": "台北駐日經濟文化代表處 急難救助", "phone": "080-1009-7179", "phone2": "080-1009-7436", "body": "只限台灣國人重大急難使用：被日本政府逮捕或拘禁、重大犯罪受害、緊急就醫等。護照遺失等非緊急事項請在上班時間打代表處總機 03-3280-7811。代表處地址：東京都港區白金台 5-20-2。", "verified": "2026-12-13", "confidence": "official", "source": "https://www.boca.gov.tw/sp-foof-countrycp-02-29-77969-1.html"}
+      ]
+    },
+    {
+      "id": "cards",
+      "title": "交通卡與票券",
+      "intro": "搭電車、地鐵、公車都可以用 IC 卡感應，不用每次買票。也能在便利商店付款。",
+      "items": [
+        {"title": "Suica、PASMO（實體卡）", "body": "東京最常用的兩種 IC 卡，功能幾乎一樣。買卡要付 ¥500 押金，儲值金額 ¥1,000 起。實體卡從 2025 年 3 月起恢復正常販售。", "verified": "2026-12-13", "confidence": "official", "source": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"},
+        {"title": "Welcome Suica、PASMO PASSPORT（觀光客版）", "body": "給短期觀光客的版本，不用押金，有效期 28 天，¥1,000 起。可在成田、羽田機場的售票機與 JR 東日本旅客服務中心購買。期限到了卡片就不能用，剩下的錢不退，最後幾天把錢花完就好。", "verified": "2026-12-13", "confidence": "official", "source": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"},
+        {"title": "Welcome Suica Mobile（手機版）", "body": "JR 東日本給觀光客的 App，出發前就能在手機上開卡、儲值，用手機感應進出站。官方說明需要使用 Apple Pay 儲值，所以主要適合 iPhone；Android 能不能用，官方資料沒寫清楚。", "verified": "2026-12-13", "confidence": "official", "source": "https://www.jreast.co.jp/e/press/pdf/20260220_wsmg_en.pdf"},
+        {"title": "Tokyo Subway Ticket 東京地鐵通票", "body": "東京 Metro 與都營地鐵全線無限搭乘，從第一次使用開始計時。不包含 JR 山手線。限外國旅客與外縣市旅客購買，可網路預購。", "price": "成人 24 小時 ¥1,000、48 小時 ¥1,500、72 小時 ¥2,000（兒童半價）", "tip": "一天搭地鐵 4 次以上才比較划算。", "verified": "2026-12-13", "confidence": "official", "source": "https://www.tokyometro.jp/en/ticket/value/travel/"}
+      ]
+    },
+    {
+      "id": "narita",
+      "title": "成田機場到市區",
+      "intro": "成田離東京市區較遠，大約 1 小時。下列時間、票價是到東京站或上野一帶的參考值。",
+      "items": [
+        {"title": "京成 Skyliner", "time": "到日暮里約 36 分、上野約 41 分", "price": "網路優惠票 ¥2,310 起", "body": "最快的方式，全車對號座。適合住上野、淺草的人。2027 年 3 月 13 日起特急費加 ¥200。", "verified": "2026-12-13", "confidence": "secondary", "source": "https://tokyocheapo.com/travel/transport/cheapest-transport-to-and-from-narita-airport/"},
+        {"title": "JR 成田特快 N'EX", "time": "到東京站約 53 分", "price": "¥3,140", "body": "全車對號座，部分班次直達澀谷、新宿、品川。適合住東京站、新宿一帶的人。", "verified": "2026-12-13", "confidence": "secondary", "source": "https://tokyocheapo.com/travel/transport/cheapest-transport-to-and-from-narita-airport/"},
+        {"title": "京成 Access 特快", "time": "到淺草約 55 分", "price": "約 ¥1,380", "body": "不用對號座，便宜又能直達淺草、日本橋、新橋。", "verified": "2026-12-13", "confidence": "secondary", "source": "https://tokyocheapo.com/travel/transport/cheapest-transport-to-and-from-narita-airport/"},
+        {"title": "低價巴士 Airport Bus TYO-NRT", "time": "到東京站約 65 分（看路況）", "price": "白天 ¥1,500，清晨與深夜 ¥3,000", "body": "最便宜的方式之一，到東京站、銀座。行李多又不想轉車的人適合。", "verified": "2026-12-13", "confidence": "secondary", "source": "https://tokyocheapo.com/travel/transport/cheapest-transport-to-and-from-narita-airport/"}
+      ]
+    },
+    {
+      "id": "haneda",
+      "title": "羽田機場到市區",
+      "intro": "羽田離市區近，約 20 到 50 分鐘。從台北松山機場飛東京的航班，就是降落在羽田。",
+      "items": [
+        {"title": "京急電鐵", "time": "到品川約 13 分；淺草約 40 分", "price": "到品川 ¥310", "body": "到品川最快，部分班次直通都營淺草線，可以一路坐到淺草。", "verified": "2026-12-13", "confidence": "secondary", "source": "https://mileasia.com/japan/haneda-airport-to-tokyo/"},
+        {"title": "東京單軌電車", "time": "到濱松町約 18 至 25 分", "price": "¥500", "body": "到濱松町後轉 JR 山手線。住東京鐵塔、增上寺一帶很方便。", "verified": "2026-12-13", "confidence": "secondary", "source": "https://mileasia.com/japan/haneda-airport-to-tokyo/"},
+        {"title": "機場利木津巴士", "time": "30 至 60 分（看路況與路線）", "price": "約 ¥1,300–2,000", "body": "直達新宿等地的主要飯店和車站，行李多的人最輕鬆。", "verified": "2026-12-13", "confidence": "secondary", "source": "https://mileasia.com/japan/haneda-airport-to-tokyo/"},
+        {"title": "計程車", "time": "20 至 45 分", "price": "到市中心約 ¥5,000–8,000", "body": "多人分攤或深夜抵達時可以考慮。", "verified": "2026-12-13", "confidence": "secondary", "source": "https://mileasia.com/japan/haneda-airport-to-tokyo/"}
+      ]
+    }
+  ]
+}

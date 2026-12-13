@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>東京旅遊達人</title>
+<meta name="theme-color" content="#d23a2b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="東京達人">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="claude:search" content="東京自由行景點瀏覽網頁，可依區域（新宿、澀谷・原宿、淺草・押上、上野、築地）與分類（美食、購物、寺廟神社、免費景點等）篩選景點。每張景點卡片附日文原名、營業時間、票價、查證日期與 Google 地圖連結，按愛心可加入「我的收藏」分頁，再到「行程規劃」把收藏排進每一天並調整順序。「實用資訊」分頁整理交通卡、機場到市區的方式與緊急電話。紅色鳥居與東京天際線插圖的旅遊指南風格。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#1a1a1a,#f2f2f2);--mute:light-dark(#5c5c5c,#b0b0b0);--red:#d23a2b;--red2:light-dark(#b02a1d,#e2584a);--line:light-dark(#e5e2de,#2e2e2e);--card:light-dark(#fff,#1c1c1c);--chip:light-dark(#f4f1ee,#262626);--blue:light-dark(#0a5cff,#6f9dff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--red);color:#fff;padding-bottom:0;position:relative;overflow:hidden}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:end}
+h1{font-size:clamp(36px,6vw,52px);line-height:1.05;margin:0 0 12px;font-weight:900}
+header p{margin:0 0 28px;font-size:17px;max-width:30em}
+header svg{display:block;width:100%;height:auto}
+@media(max-width:700px){header .wrap{grid-template-columns:1fr}header p{margin-bottom:8px}}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-block:6px}
+.row b{font-size:14px;color:var(--mute);width:3.5em;flex:none}
+button.chip{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+button.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button.chip:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.count{font-size:15px;color:var(--mute);margin:0 0 16px}
+.tabs{display:flex;gap:0;overflow-x:auto;margin-bottom:8px;border-bottom:2px solid var(--line)}
+.tabs button{font:inherit;font-size:17px;font-weight:700;min-height:48px;padding:0 18px;background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;color:var(--mute);cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.tabs button:focus-visible,button.fav:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+button.fav{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--chip);color:var(--mute);cursor:pointer;display:grid;place-items:center;padding:0}
+button.fav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+button.fav[aria-pressed=true]{color:var(--red);border-color:var(--red)}
+button.fav[aria-pressed=true] svg{fill:currentColor}
+body.favview .filters .row{opacity:.45}
+body.planview .filters .row,body.infoview .filters .row{display:none}
+.info{display:grid;gap:32px}
+.info h2{font-size:clamp(26px,4vw,34px);line-height:1.1;margin:0 0 6px}
+.info .intro{color:var(--mute);margin:0 0 14px}
+.jump{display:flex;flex-wrap:wrap;gap:8px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:var(--chip);color:var(--ink);text-decoration:none;font-weight:700}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.item h3{margin:0;font-size:19px;line-height:1.3}
+.item p{margin:0}
+.tel{font-size:clamp(30px,6vw,40px);font-weight:900;line-height:1.1;color:var(--red2);text-decoration:none;letter-spacing:.01em}
+.tel2{font-size:22px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:700}
+.tip{font-size:15px;background:var(--chip);border-radius:8px;padding:6px 10px}
+#emergency .item{border-color:var(--red)}
+.plan{display:grid;gap:22px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.dh{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.dh h2{margin:0;font-size:24px}
+.dh small{font-size:15px;color:var(--mute);font-weight:400;margin-left:8px}
+.day ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.day li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:4px 12px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.num{width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;display:grid;place-items:center}
+.day li b{font-size:18px}.day li .ja{display:inline;margin-left:6px}
+.meta{font-size:14px;color:var(--mute)}
+.ctl{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.btn{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+.btn:disabled{opacity:.35;cursor:default}
+.btn.p{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+select.btn{font-size:16px;padding:0 10px}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.dh a.map{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;font-weight:700;text-decoration:none;background:var(--red);color:#fff}
+.hint{color:var(--mute);margin:0;font-size:15px}
+.pool{border-style:dashed}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+article h2{margin:0;font-size:22px;line-height:1.2}
+.ja{color:var(--mute);font-size:15px;margin-top:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:2px 10px;border-radius:12px;background:var(--chip)}
+.tag.a{background:var(--red);color:#fff}
+article p{margin:0}
+dl{margin:0;display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:4px 10px;font-size:15px}
+dt{color:var(--mute)}dd{margin:0}
+.note{font-size:14px;color:var(--mute)}
+.chk{font-size:13px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;color:var(--mute)}
+.lv{padding:1px 8px;border-radius:10px;border:1px solid currentColor}
+.lv.official{color:light-dark(#0b7a3b,#4cc77f)}.lv.secondary{color:var(--blue)}.lv.unverified{color:var(--red2)}
+.acts{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;padding-top:6px}
+.acts a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font-weight:700;text-decoration:none}
+.map{background:var(--red);color:#fff}.src{color:var(--ink);border:1px solid var(--line)}
+.empty{padding:40px 0;color:var(--mute)}
+footer{border-top:4px solid var(--red);font-size:14px;color:var(--mute)}
+footer p{margin:0 0 8px;max-width:70ch}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div>
+   <h1>東京旅遊達人</h1>
+   <p>給第一、二次去東京的自由行旅客。選區域、選類型，找到今天想去的地方。</p>
+  </div>
+  <svg viewBox="0 0 600 260" role="img" aria-label="東京天際線：晴空塔、高樓與鳥居">
+   <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9604f"/><stop offset="1" stop-color="#d23a2b"/></linearGradient></defs>
+   <rect width="600" height="260" fill="url(#sky)"/>
+   <circle cx="470" cy="90" r="42" fill="#f6c9a8" opacity=".55"/>
+   <g fill="#e98676"><rect x="20" y="150" width="50" height="110"/><rect x="80" y="120" width="36" height="140"/><rect x="250" y="135" width="44" height="125"/><rect x="420" y="150" width="60" height="110"/><rect x="530" y="128" width="50" height="132"/></g>
+   <g fill="#a8281c">
+    <path d="M196 260 L203 70 L207 70 L214 260Z"/><rect x="198" y="118" width="14" height="10" rx="2"/><rect x="200" y="150" width="10" height="8" rx="2"/><path d="M204 18 L206 18 L206 70 L204 70Z"/>
+    <path d="M300 260 V112 L326 96 L352 112 V260Z"/><rect x="120" y="170" width="48" height="90"/><rect x="360" y="160" width="54" height="100"/><path d="M486 260 V150 h30 l10 16 V260Z"/>
+   </g>
+   <g fill="#fff" opacity=".22"><rect x="308" y="125" width="6" height="8"/><rect x="322" y="125" width="6" height="8"/><rect x="336" y="125" width="6" height="8"/><rect x="308" y="145" width="6" height="8"/><rect x="336" y="145" width="6" height="8"/><rect x="368" y="175" width="8" height="8"/><rect x="384" y="175" width="8" height="8"/><rect x="128" y="185" width="8" height="8"/><rect x="146" y="185" width="8" height="8"/></g>
+   <g fill="#1a1a1a">
+    <path d="M40 196 Q120 186 200 196 L200 206 Q120 197 40 206Z"/>
+    <rect x="52" y="214" width="136" height="8"/>
+    <rect x="70" y="200" width="11" height="60"/><rect x="159" y="200" width="11" height="60"/>
+    <rect x="116" y="206" width="8" height="10"/>
+   </g>
+   <rect y="252" width="600" height="8" fill="#1a1a1a"/>
+  </svg>
+ </div>
+</header>
+
+<section class="filters band" aria-label="篩選">
+ <div class="wrap">
+  <div class="tabs" role="tablist"><button id="tab-all" role="tab" aria-selected="true" data-view="all">全部景點</button><button id="tab-fav" role="tab" aria-selected="false" data-view="fav">我的收藏 (<span id="favn">0</span>)</button><button id="tab-plan" role="tab" aria-selected="false" data-view="plan">行程規劃</button><button id="tab-info" role="tab" aria-selected="false" data-view="info">實用資訊</button></div>
+  <div class="row" id="areas"><b>區域</b></div>
+  <div class="row" id="cats"><b>分類</b></div>
+ </div>
+</section>
+
+<main class="band">
+ <div class="wrap">
+  <p class="count" id="count">景點資料載入中…</p>
+  <div class="grid" id="list"></div>
+ </div>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <p>營業時間與票價會變動，每張卡片都標了查證日期與可信度：「官方」來自景點或東京觀光官網，「旅遊網站」來自可靠的第三方整理，「需自行確認」代表依店家而異。出發前請再點來源確認。</p>
+  <p>地圖連結會開啟 Google 地圖，本網站不使用任何付費服務。</p>
+  <p>電話號碼在部分 App 裡點了不會撥號，請照著畫面上的號碼手動撥打。</p>
+  <p>「我的收藏」和「行程規劃」只存在你目前這個瀏覽器裡，不會上傳；換手機、換瀏覽器或清除瀏覽資料後就看不到。</p>
+ </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const LV={official:'官方',secondary:'旅遊網站',unverified:'需自行確認'};
+const st={area:'全部',cat:'全部'};
+try{const s=JSON.parse(localStorage.getItem('tt-filter')||'{}');if(s.area)st.area=s.area;if(s.cat)st.cat=s.cat}catch(e){}
+let data=null,view='all',favs=[];
+try{const f=JSON.parse(localStorage.getItem('tt-favorites')||'[]');if(Array.isArray(f))favs=f.filter(x=>typeof x==='string')}catch(e){}
+let plan=[[]];
+try{const p=JSON.parse(localStorage.getItem('tt-plan')||'null');if(p&&Array.isArray(p.days)&&p.days.length)plan=p.days.map(d=>Array.isArray(d)?d.filter(x=>typeof x==='string'):[])}catch(e){}
+const savePlan=()=>{try{localStorage.setItem('tt-plan',JSON.stringify({days:plan}))}catch(e){}};
+const saveFavs=()=>{try{localStorage.setItem('tt-favorites',JSON.stringify(favs))}catch(e){}};
+const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.6 8 3.4 4.5 6.9 4.5c2.1 0 3.5 1.2 5.1 3 1.6-1.8 3-3 5.1-3 3.5 0 5.3 3.5 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg>';
+
+const chips=(el,list,key)=>{
+ el.insertAdjacentHTML('beforeend',['全部',...list].map(v=>`<button class="chip" data-k="${key}" data-v="${esc(v)}" aria-pressed="${st[key]===v}">${esc(v)}</button>`).join(''));
+};
+const card=s=>{
+ const map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.map_query);
+ return `<article>
+  <div class="top"><div><h2>${esc(s.name)}</h2><div class="ja" lang="ja">${esc(s.name_ja)}</div></div><button class="fav" data-id="${esc(s.id)}" aria-pressed="${favs.includes(s.id)}" aria-label="收藏 ${esc(s.name)}">${HEART}</button></div>
+  <div class="tags"><span class="tag a">${esc(s.area)}</span>${s.categories.map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div>
+  <p>${esc(s.summary)}</p>
+  <dl><dt>營業時間</dt><dd>${esc(s.hours)}</dd><dt>票價</dt><dd>${esc(s.price)}</dd><dt>公休</dt><dd>${esc(s.closed)}</dd><dt>車站</dt><dd>${esc(s.station)}</dd></dl>
+  ${s.note?`<p class="note">${esc(s.note)}</p>`:''}
+  <div class="chk"><span class="lv ${esc(s.confidence)}">${esc(LV[s.confidence]||s.confidence)}</span><span>查證日期 ${esc(s.verified)}</span></div>
+  <div class="acts"><a class="map" href="${esc(map)}" target="_blank" rel="noopener">Google 地圖</a>${s.source?`<a class="src" href="${esc(s.source)}" target="_blank" rel="noopener">資料來源</a>`:''}</div>
+ </article>`;
+};
+const byId=id=>data.spots.find(s=>s.id===id);
+const q=s=>encodeURIComponent(s.map_query);
+const dayOpts=(cur,lead)=>`<option value="">${lead}</option>`+plan.map((_,i)=>i===cur?'':`<option value="${i}">第 ${i+1} 天</option>`).join('');
+const renderPlan=(list,count)=>{
+ plan=plan.map(d=>d.filter(byId));
+ const used=new Set(plan.flat());
+ const pool=favs.filter(id=>byId(id)&&!used.has(id));
+ count.textContent=`共 ${plan.length} 天，已排 ${used.size} 個景點`;
+ const days=plan.map((d,i)=>{
+  const sp=d.map(byId);
+  const areas=[...new Set(sp.map(s=>s.area))];
+  let route='';
+  if(sp.length>1){
+   route='https://www.google.com/maps/dir/?api=1&origin='+q(sp[0])+'&destination='+q(sp[sp.length-1])+(sp.length>2?'&waypoints='+sp.slice(1,-1).map(q).join('%7C'):'');
+  }
+  return `<section class="day"><div class="dh"><h2>第 ${i+1} 天<small>${sp.length} 個景點${areas.length?'・'+areas.map(esc).join('、'):''}</small></h2><div class="ctl" style="margin:0">${route?`<a class="map" href="${esc(route)}" target="_blank" rel="noopener">Google 地圖路線</a>`:''}${plan.length>1?`<button class="btn" data-act="delday" data-d="${i}">刪除這天</button>`:''}</div></div>
+  ${sp.length?`<ol>${sp.map((s,j)=>`<li><span class="num">${j+1}</span><div><b>${esc(s.name)}</b><span class="ja" lang="ja">${esc(s.name_ja)}</span><div class="meta">${esc(s.area)}・${esc(s.hours)}</div></div>
+   <div class="ctl"><button class="btn" data-act="up" data-d="${i}" data-j="${j}" ${j?'':'disabled'} aria-label="上移 ${esc(s.name)}">上移</button><button class="btn" data-act="down" data-d="${i}" data-j="${j}" ${j<sp.length-1?'':'disabled'} aria-label="下移 ${esc(s.name)}">下移</button>
+   <select class="btn" data-act="move" data-d="${i}" data-j="${j}" aria-label="移動 ${esc(s.name)}">${dayOpts(i,'移到…')}<option value="out">移出行程</option></select></div></li>`).join('')}</ol>`:'<p class="hint">這天還沒有景點，從下方「還沒安排的收藏」加進來。</p>'}
+  </section>`;
+ }).join('');
+ const poolHtml=`<section class="day pool"><div class="dh"><h2>還沒安排的收藏<small>${pool.length} 個</small></h2></div>
+  ${pool.length?`<ol>${pool.map(id=>{const s=byId(id);return `<li><span class="num" style="background:var(--chip);color:var(--ink)">＋</span><div><b>${esc(s.name)}</b><span class="ja" lang="ja">${esc(s.name_ja)}</span><div class="meta">${esc(s.area)}</div></div>
+   <div class="ctl"><select class="btn" data-act="add" data-id="${esc(id)}" aria-label="把 ${esc(s.name)} 加入哪一天">${dayOpts(-1,'加入第幾天…')}</select></div></li>`}).join('')}</ol>`:`<p class="hint">${favs.length?'收藏的景點都排進行程了。':'還沒有收藏。先到「全部景點」按愛心收藏，再回來排行程。'}</p>`}
+ </section>`;
+ list.innerHTML=days+`<div><button class="btn p" data-act="addday">新增一天</button></div>`+poolHtml;
+};
+const planAct=e=>{
+ const b=e.target.closest('[data-act]');if(!b||view!=='plan')return;
+ const a=b.dataset.act,d=+b.dataset.d,j=+b.dataset.j;
+ if(e.type==='click'&&b.tagName==='SELECT')return;
+ if(a==='addday')plan.push([]);
+ else if(a==='delday'){plan.splice(d,1);if(!plan.length)plan=[[]]}
+ else if(a==='up'&&j>0){const t=plan[d];[t[j-1],t[j]]=[t[j],t[j-1]]}
+ else if(a==='down'&&j<plan[d].length-1){const t=plan[d];[t[j+1],t[j]]=[t[j],t[j+1]]}
+ else if(a==='move'){if(!b.value)return;const [id]=plan[d].splice(j,1);if(b.value!=='out')plan[+b.value].push(id)}
+ else if(a==='add'){if(!b.value)return;plan[+b.value].push(b.dataset.id)}
+ else return;
+ savePlan();render();
+ if(a==='addday')document.querySelectorAll('.day:not(.pool)')[plan.length-1]?.scrollIntoView({block:'nearest'});
+};
+document.getElementById('list').addEventListener('click',planAct);
+document.getElementById('list').addEventListener('change',planAct);
+let info=null,infoErr=false;
+const telLink=n=>`<a class="tel" href="tel:${esc(n.replace(/[^0-9+]/g,''))}">${esc(n)}</a>`;
+const renderInfo=(list,count)=>{
+ if(!info){
+  count.textContent=infoErr?'實用資訊載入失敗，請重新整理頁面。':'實用資訊載入中…';list.innerHTML='';
+  if(!infoErr)fetch('info.json').then(r=>r.json()).then(d=>{info=d;if(view==='info')render()}).catch(()=>{infoErr=true;if(view==='info')render()});
+  return;
+ }
+ count.textContent=`資料更新 ${info.updated}・票價與時間會變動，出發前請點來源再確認`;
+ list.innerHTML=`<nav class="jump" aria-label="跳到">${info.sections.map(s=>`<a href="#${esc(s.id)}">${esc(s.title)}</a>`).join('')}</nav>`+
+ info.sections.map(s=>`<section id="${esc(s.id)}"><h2>${esc(s.title)}</h2><p class="intro">${esc(s.intro)}</p><div class="items">${s.items.map(it=>`<div class="item">
+  <h3>${esc(it.title)}</h3>
+  ${it.phone?telLink(it.phone):''}${it.phone2?`<span class="tel2">${telLink(it.phone2)}</span>`:''}
+  ${it.time||it.price?`<div class="facts">${it.time?`<span>${esc(it.time)}</span>`:''}${it.price?`<span>${esc(it.price)}</span>`:''}</div>`:''}
+  <p>${esc(it.body)}</p>
+  ${it.tip?`<p class="tip">${esc(it.tip)}</p>`:''}
+  <div class="chk"><span class="lv ${esc(it.confidence)}">${esc(LV[it.confidence]||it.confidence)}</span><span>查證日期 ${esc(it.verified)}</span>${it.source?`<a href="${esc(it.source)}" target="_blank" rel="noopener">來源</a>`:''}</div>
+ </div>`).join('')}</div></section>`).join('');
+};
+const render=()=>{
+ document.querySelectorAll('button.chip').forEach(b=>b.setAttribute('aria-pressed',st[b.dataset.k]===b.dataset.v));
+ document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.view===view));
+ document.body.classList.toggle('favview',view==='fav');
+ document.body.classList.toggle('planview',view==='plan');
+ document.body.classList.toggle('infoview',view==='info');
+ const known=favs.filter(id=>data.spots.some(s=>s.id===id));
+ document.getElementById('favn').textContent=known.length;
+ const list=document.getElementById('list'),count=document.getElementById('count');
+ list.className=view==='plan'?'plan':view==='info'?'info':'grid';
+ if(view==='plan'){renderPlan(list,count);return}
+ if(view==='info'){renderInfo(list,count);return}
+ if(view==='fav'){
+  const out=known.map(id=>data.spots.find(s=>s.id===id));
+  count.textContent=out.length?`已收藏 ${out.length} 個景點，依收藏順序排列`:'';
+  list.innerHTML=out.length?out.map(card).join(''):'<p class="empty">還沒有收藏。回到「全部景點」，按卡片右上角的愛心就能加入收藏。</p>';
+  return;
+ }
+ const out=data.spots.filter(s=>(st.area==='全部'||s.area===st.area)&&(st.cat==='全部'||s.categories.includes(st.cat)));
+ count.textContent=`共 ${out.length} 個景點　資料更新 ${data.updated}`;
+ list.innerHTML=out.length?out.map(card).join(''):'<p class="empty">這個組合目前沒有景點，換個區域或分類看看。</p>';
+};
+document.getElementById('list').addEventListener('click',e=>{
+ const b=e.target.closest('button.fav');if(!b)return;
+ const id=b.dataset.id;
+ favs=favs.includes(id)?favs.filter(x=>x!==id):[...favs,id];
+ saveFavs();
+ if(view==='fav'){render();return}
+ b.setAttribute('aria-pressed',favs.includes(id));
+ document.getElementById('favn').textContent=favs.filter(x=>data.spots.some(s=>s.id===x)).length;
+});
+document.querySelector('.filters').addEventListener('click',e=>{
+ const t=e.target.closest('.tabs button');
+ if(t){view=t.dataset.view;render();return}
+ const b=e.target.closest('button.chip');if(!b)return;
+ if(view!=='all')view='all';
+ st[b.dataset.k]=b.dataset.v;
+ try{localStorage.setItem('tt-filter',JSON.stringify(st))}catch(e){}
+ render();
+});
+fetch('spots.json').then(r=>r.json()).then(d=>{
+ data=d;
+ if(!d.areas.includes(st.area))st.area='全部';
+ if(!d.categories.includes(st.cat))st.cat='全部';
+ chips(document.getElementById('areas'),d.areas,'area');
+ chips(document.getElementById('cats'),d.categories,'cat');
+ render();
+}).catch(()=>{document.getElementById('count').textContent='景點資料載入失敗，請重新整理頁面。'});
+}
+</script>
+<script>
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.(ai|site)|claudeusercontent/.test(location.hostname)){
+ addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});
+}
+</script>
+</body>
+</html>
