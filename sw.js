@@ -1,6 +1,6 @@
 // 東京旅遊達人 離線小幫手：先上網拿最新資料，沒網路時用上次存下來的版本。
-const CACHE = 'tokyo-app-v1';
-const FILES = ['./', 'index.html', 'spots.json', 'info.json', 'manifest.webmanifest',
+const CACHE = 'tokyo-app-v2';
+const FILES = ['./', 'index.html', 'spots.json', 'info.json', 'guide.json', 'manifest.webmanifest',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

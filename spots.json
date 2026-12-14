@@ -1,18 +1,40 @@
 {
-  "說明": "東京旅遊達人 景點資料。每筆景點一個物件。verified 是查證日期；confidence：official＝官方或東京觀光官網、secondary＝可靠的旅遊網站、unverified＝依店家而異，未能從官方查到統一時間。",
-  "updated": "2026-12-13",
+  "說明": "東京旅遊達人 景點資料。每筆景點一個物件。verified 是查證日期；confidence：official＝官方或東京觀光官網、secondary＝可靠的旅遊網站、unverified＝依店家而異，未能從官方查到統一時間。 ward 是行政區（東京 23 區、稻城市等），網站的「地區」選單用它篩選。整理日期＝Claude 依既有資料整理、尚未逐一對照官網。",
+  "updated": "2026-12-14",
   "areas": [
+    "淺草・押上",
     "新宿",
     "澀谷・原宿",
-    "淺草・押上",
-    "上野",
     "築地",
-    "銀座",
+    "上野",
     "麻布・六本木",
+    "銀座",
     "台場",
+    "舞濱（千葉）",
     "東京車站",
     "本鄉",
-    "舞濱（千葉）"
+    "秋葉原",
+    "銀座・日本橋",
+    "水道橋・後樂園",
+    "兩國",
+    "豐洲",
+    "清澄白河",
+    "戶越",
+    "中目黑",
+    "羽田機場",
+    "世田谷",
+    "下北澤",
+    "中野",
+    "高圓寺",
+    "池袋",
+    "王子・駒込",
+    "荒川",
+    "板橋",
+    "練馬",
+    "西新井",
+    "柴又",
+    "葛西",
+    "稻城（多摩）"
   ],
   "categories": [
     "美食",
@@ -21,7 +43,9 @@
     "免費景點",
     "展望台",
     "公園",
-    "主題樂園"
+    "主題樂園",
+    "博物館美術館",
+    "動漫"
   ],
   "spots": [
     {
@@ -41,7 +65,8 @@
       "verified": "2026-12-13",
       "confidence": "secondary",
       "source": "https://www.japan-guide.com/e/e3001.html",
-      "map_query": "浅草寺"
+      "map_query": "浅草寺",
+      "ward": "台東區"
     },
     {
       "id": "skytree",
@@ -60,7 +85,8 @@
       "confidence": "secondary",
       "note": "票價取自旅遊網站 2026 年 6 月的整理，出發前請到官網再確認。",
       "source": "https://tokyocheapo.com/entertainment/sightseeing/tokyo-skytree/",
-      "map_query": "東京スカイツリー"
+      "map_query": "東京スカイツリー",
+      "ward": "墨田區"
     },
     {
       "id": "tocho",
@@ -79,7 +105,8 @@
       "verified": "2026-12-13",
       "confidence": "official",
       "source": "https://www.gotokyo.org/en/spot/74/index.html",
-      "map_query": "東京都庁展望室"
+      "map_query": "東京都庁展望室",
+      "ward": "新宿區"
     },
     {
       "id": "gyoen",
@@ -97,7 +124,8 @@
       "verified": "2026-12-13",
       "confidence": "official",
       "source": "https://policies.env.go.jp/national-garden/shinjukugyoen/english/guide/information/",
-      "map_query": "新宿御苑"
+      "map_query": "新宿御苑",
+      "ward": "新宿區"
     },
     {
       "id": "omoide",
@@ -116,7 +144,8 @@
       "confidence": "unverified",
       "note": "東京觀光官網沒有列出統一營業時間，請以各店家為準。部分小店只收現金。",
       "source": "https://www.gotokyo.org/en/spot/63/index.html",
-      "map_query": "思い出横丁"
+      "map_query": "思い出横丁",
+      "ward": "新宿區"
     },
     {
       "id": "scramble",
@@ -135,7 +164,8 @@
       "confidence": "official",
       "note": "這是公共道路，沒有營業時間與門票。",
       "source": null,
-      "map_query": "渋谷スクランブル交差点"
+      "map_query": "渋谷スクランブル交差点",
+      "ward": "澀谷區"
     },
     {
       "id": "shibuyasky",
@@ -154,7 +184,8 @@
       "confidence": "official",
       "note": "黃昏時段很熱門，建議提早網路預約。",
       "source": "https://www.gotokyo.org/en/spot/1749/index.html",
-      "map_query": "SHIBUYA SKY"
+      "map_query": "SHIBUYA SKY",
+      "ward": "澀谷區"
     },
     {
       "id": "meijijingu",
@@ -174,7 +205,8 @@
       "confidence": "official",
       "note": "新年參拜（1月1日至3日）人潮非常多。",
       "source": "https://www.meijijingu.or.jp/en/visit/",
-      "map_query": "明治神宮"
+      "map_query": "明治神宮",
+      "ward": "澀谷區"
     },
     {
       "id": "takeshita",
@@ -194,7 +226,8 @@
       "confidence": "unverified",
       "note": "週末下午人潮非常擁擠，平日上午比較好逛。",
       "source": "https://www.gotokyo.org/en/spot/48/index.html",
-      "map_query": "竹下通り"
+      "map_query": "竹下通り",
+      "ward": "澀谷區"
     },
     {
       "id": "tsukiji",
@@ -214,7 +247,8 @@
       "confidence": "official",
       "note": "休市日以築地場外市場官網的行事曆為準。",
       "source": "https://www.gotokyo.org/en/spot/65/index.html",
-      "map_query": "築地場外市場"
+      "map_query": "築地場外市場",
+      "ward": "中央區"
     },
     {
       "id": "ameyoko",
@@ -233,7 +267,8 @@
       "verified": "2026-12-13",
       "confidence": "unverified",
       "source": "https://www.gotokyo.org/en/spot/71/index.html",
-      "map_query": "アメ横商店街"
+      "map_query": "アメ横商店街",
+      "ward": "台東區"
     },
     {
       "id": "tokyotower",
@@ -252,7 +287,8 @@
       "confidence": "secondary",
       "note": "票價取自旅遊網站 2026 年 11 月對照官網的整理；人多時最後入場可能提早。",
       "source": "https://www.japan-travel-kit.com/guides/attractions/tokyo-tower-tickets",
-      "map_query": "東京タワー"
+      "map_query": "東京タワー",
+      "ward": "港區"
     },
     {
       "id": "zojoji",
@@ -272,7 +308,8 @@
       "confidence": "official",
       "note": "正門三解脫門整修中，預計 2032 年 11 月完工。官網沒寫本堂開放時間，建議白天前往。",
       "source": "https://zojoji.or.jp/en",
-      "map_query": "増上寺"
+      "map_query": "増上寺",
+      "ward": "港區"
     },
     {
       "id": "azabudai",
@@ -291,7 +328,8 @@
       "confidence": "unverified",
       "note": "33 樓 Sky Lobby 原本免費開放，2024 年 4 月 18 日起改為只限租戶與咖啡廳、餐廳的客人進入。費用與時間是 2024 年的資料，出發前請再確認。",
       "source": "https://azabu-guide.jp/sky-room-cafe-lobby/",
-      "map_query": "麻布台ヒルズ 森JPタワー"
+      "map_query": "麻布台ヒルズ 森JPタワー",
+      "ward": "港區"
     },
     {
       "id": "roppongihills",
@@ -310,7 +348,8 @@
       "confidence": "official",
       "note": "11月13日至12月25日聖誕活動期間另有含一杯飲料的網路票 ¥2,700。",
       "source": "https://art-view.roppongihills.com/en/info/",
-      "map_query": "東京シティビュー"
+      "map_query": "東京シティビュー",
+      "ward": "港區"
     },
     {
       "id": "kabukicho",
@@ -330,7 +369,8 @@
       "confidence": "official",
       "note": "東京警視廳提醒：不要跟著街頭拉客的人進店，進店前先確認價格，避免被收高額費用。",
       "source": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/safe_society/victim_of_crime/sakariba_topics.html",
-      "map_query": "歌舞伎町一番街"
+      "map_query": "歌舞伎町一番街",
+      "ward": "新宿區"
     },
     {
       "id": "godzilla",
@@ -349,7 +389,8 @@
       "confidence": "unverified",
       "note": "8 樓露台有一段時間暫停開放，能不能上去要看飯店最新公告。",
       "source": "https://www.timeout.com/tokyo/news/heres-how-you-can-see-the-godzilla-in-shinjuku-up-close-072723",
-      "map_query": "ゴジラヘッド 新宿東宝ビル"
+      "map_query": "ゴジラヘッド 新宿東宝ビル",
+      "ward": "新宿區"
     },
     {
       "id": "ginza",
@@ -369,7 +410,8 @@
       "confidence": "official",
       "note": "店家營業時間依各店而異。",
       "source": "https://www.ginza.jp/en/?p=5006",
-      "map_query": "銀座 中央通り"
+      "map_query": "銀座 中央通り",
+      "ward": "中央區"
     },
     {
       "id": "odaiba",
@@ -389,7 +431,8 @@
       "confidence": "unverified",
       "note": "以前很有名的台場獨角獸鋼彈立像已在 2026 年 8 月底撤展，現在看不到了。",
       "source": "https://www.gotokyo.org/en/spot/39/index.html",
-      "map_query": "お台場海浜公園"
+      "map_query": "お台場海浜公園",
+      "ward": "港區"
     },
     {
       "id": "disney",
@@ -408,7 +451,8 @@
       "confidence": "official",
       "note": "門票採日期指定制，每天 14:00 開賣兩個月後同一天的票，熱門日期會售完，請提早網路購票。",
       "source": "https://www.tokyodisneyresort.jp/en/ticket/index/202612/",
-      "map_query": "東京ディズニーリゾート"
+      "map_query": "東京ディズニーリゾート",
+      "ward": "千葉縣浦安市"
     },
     {
       "id": "tokyostation",
@@ -429,7 +473,8 @@
       "confidence": "secondary",
       "note": "商店營業時間未從官方查到統一資料。拍紅磚站房的好位置是丸之內站前廣場。",
       "source": "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-station-and-marunouchi/index.html",
-      "map_query": "東京駅 丸の内駅舎"
+      "map_query": "東京駅 丸の内駅舎",
+      "ward": "千代田區"
     },
     {
       "id": "utokyo",
@@ -448,7 +493,876 @@
       "confidence": "official",
       "note": "校方規定：保持安靜、不可進入教學大樓、照片影片僅限個人使用，不可公開上傳到網路或媒體；11:30–13:30 學生餐廳不開放外人。",
       "source": "https://www.u-tokyo.ac.jp/en/general/visit_campuses.html",
-      "map_query": "東京大学 赤門"
+      "map_query": "東京大学 赤門",
+      "ward": "文京區"
+    },
+    {
+      "id": "higashigyoen",
+      "name": "皇居東御苑",
+      "name_ja": "皇居東御苑",
+      "ward": "千代田區",
+      "area": "東京車站",
+      "categories": [
+        "公園",
+        "免費景點"
+      ],
+      "summary": "以前江戶城本丸的所在地，可以看到天守台石牆和大片日式庭園，從東京車站走過去約 15 分鐘。",
+      "hours": "9:00 開園，閉園時間依季節 16:00–18:00",
+      "price": "免費",
+      "closed": "週一、週五、年末年始（遇假日另有調整）",
+      "station": "大手町站 C13a 出口步行約 5 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "皇居東御苑"
+    },
+    {
+      "id": "akihabara",
+      "name": "秋葉原電器街",
+      "name_ja": "秋葉原電気街",
+      "ward": "千代田區",
+      "area": "秋葉原",
+      "categories": [
+        "購物",
+        "動漫"
+      ],
+      "summary": "電器、動漫、模型、電玩的大本營，中央通兩側都是大型電器行和動漫專賣店，週日下午常有步行者天國。",
+      "hours": "多數店家約 10:00–20:00（依店家而異）",
+      "price": "免費逛街",
+      "closed": "依店家而異",
+      "station": "JR／日比谷線 秋葉原站 電氣街口",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "秋葉原電気街"
+    },
+    {
+      "id": "kandamyojin",
+      "name": "神田明神",
+      "name_ja": "神田明神",
+      "ward": "千代田區",
+      "area": "秋葉原",
+      "categories": [
+        "寺廟神社",
+        "免費景點"
+      ],
+      "summary": "有 1300 年歷史的神社，保佑生意興隆，離秋葉原很近，也常和動漫作品合作推出御守。",
+      "hours": "境內全天開放（授與所等設施有時間限制）",
+      "price": "免費",
+      "closed": "無休",
+      "station": "JR／丸之內線 御茶之水站 步行約 5 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "神田明神"
+    },
+    {
+      "id": "nihonbashi",
+      "name": "日本橋",
+      "name_ja": "日本橋",
+      "ward": "中央區",
+      "area": "銀座・日本橋",
+      "categories": [
+        "免費景點",
+        "購物"
+      ],
+      "summary": "江戶時代五街道的起點，石造橋上有麒麟銅像；周邊是三越本店、COREDO 室町等老字號百貨。",
+      "hours": "橋全天可通行；百貨約 10:00–19:00",
+      "price": "免費",
+      "closed": "無",
+      "station": "銀座線／半藏門線 三越前站 B5 出口旁",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "日本橋"
+    },
+    {
+      "id": "hamarikyu",
+      "name": "濱離宮恩賜庭園",
+      "name_ja": "浜離宮恩賜庭園",
+      "ward": "中央區",
+      "area": "築地",
+      "categories": [
+        "公園"
+      ],
+      "summary": "被高樓包圍的江戶時代大名庭園，引海水入池，可以在池中茶屋喝抹茶，離築地與汐留都很近。",
+      "hours": "9:00–17:00（最後入園 16:30）",
+      "price": "一般 ¥300",
+      "closed": "年末年始",
+      "station": "大江戶線 汐留站 步行約 7 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "浜離宮恩賜庭園"
+    },
+    {
+      "id": "koishikawa",
+      "name": "小石川後樂園",
+      "name_ja": "小石川後楽園",
+      "ward": "文京區",
+      "area": "水道橋・後樂園",
+      "categories": [
+        "公園"
+      ],
+      "summary": "江戶初期的大名庭園，秋天紅葉很美，就在東京巨蛋旁邊，可以安排同一天。",
+      "hours": "9:00–17:00（最後入園 16:30）",
+      "price": "一般 ¥300",
+      "closed": "年末年始",
+      "station": "大江戶線 飯田橋站 C3 出口步行約 3 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "小石川後楽園"
+    },
+    {
+      "id": "tokyodome",
+      "name": "東京巨蛋城",
+      "name_ja": "東京ドームシティ",
+      "ward": "文京區",
+      "area": "水道橋・後樂園",
+      "categories": [
+        "主題樂園",
+        "購物"
+      ],
+      "summary": "東京巨蛋周邊的遊樂區，有雲霄飛車、摩天輪和購物商場，看棒球或演唱會前後可以順便逛。",
+      "hours": "設施時間各自不同，大約 10:00–21:00",
+      "price": "入場免費，遊樂設施單次付費",
+      "closed": "依設施而異",
+      "station": "JR／三田線 水道橋站、丸之內線／南北線 後樂園站",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "東京ドームシティ"
+    },
+    {
+      "id": "uenopark",
+      "name": "上野恩賜公園",
+      "name_ja": "上野恩賜公園",
+      "ward": "台東區",
+      "area": "上野",
+      "categories": [
+        "公園",
+        "免費景點"
+      ],
+      "summary": "東京代表性的大公園，園內有博物館、美術館、上野動物園和不忍池，春天是賞櫻名所。",
+      "hours": "5:00–23:00",
+      "price": "免費（園內博物館與動物園另收費）",
+      "closed": "無休",
+      "station": "JR 上野站 公園口出來就到",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "上野恩賜公園"
+    },
+    {
+      "id": "tnm",
+      "name": "東京國立博物館",
+      "name_ja": "東京国立博物館",
+      "ward": "台東區",
+      "area": "上野",
+      "categories": [
+        "博物館美術館"
+      ],
+      "summary": "日本歷史最悠久的博物館，收藏國寶與重要文化財，可以一次看懂日本美術和歷史。",
+      "hours": "9:30–17:00（部分日子延長開館）",
+      "price": "綜合文化展 一般 ¥1,000；未滿 18 歲與 70 歲以上免費；特展另收費",
+      "closed": "週一（遇假日改隔天）、年末年始",
+      "station": "JR 上野站 公園口 步行約 10 分",
+      "verified": "2026-12-14",
+      "confidence": "secondary",
+      "note": "特展票價每檔不同，請看官網。",
+      "source": "https://www.tokyoartbeat.com/venue/1DC8EF86",
+      "map_query": "東京国立博物館"
+    },
+    {
+      "id": "kappabashi",
+      "name": "合羽橋道具街",
+      "name_ja": "かっぱ橋道具街",
+      "ward": "台東區",
+      "area": "淺草・押上",
+      "categories": [
+        "購物"
+      ],
+      "summary": "約 800 公尺的廚具專門街，日本刀具、餐具和逼真的食物模型都買得到，從淺草寺走過去約 10 分鐘。",
+      "hours": "多數店家約 9:00–17:00",
+      "price": "免費逛街",
+      "closed": "很多店家週日休息（依店家而異）",
+      "station": "銀座線 田原町站 3 號出口步行約 5 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "かっぱ橋道具街"
+    },
+    {
+      "id": "edohaku",
+      "name": "江戶東京博物館",
+      "name_ja": "江戸東京博物館",
+      "ward": "墨田區",
+      "area": "兩國",
+      "categories": [
+        "博物館美術館"
+      ],
+      "summary": "整修四年後在 2026 年 3 月 31 日重新開館，有實際大小的日本橋模型和江戶街景，認識東京歷史的好地方。",
+      "hours": "9:30–17:30（週六到 19:30），最後入館閉館前 30 分",
+      "price": "常設展 一般 ¥800",
+      "closed": "週一（遇假日改隔天）、年末年始",
+      "station": "大江戶線 兩國站 A3、A4 出口步行 1 分",
+      "verified": "2026-12-14",
+      "confidence": "official",
+      "note": "重新開館日期依東京都公告；開館時間與票價取自東京觀光官網。",
+      "source": "https://www.gotokyo.org/jp/spot/1745/index.html",
+      "map_query": "江戸東京博物館"
+    },
+    {
+      "id": "kokugikan",
+      "name": "兩國國技館",
+      "name_ja": "両国国技館",
+      "ward": "墨田區",
+      "area": "兩國",
+      "categories": [
+        "免費景點"
+      ],
+      "summary": "相撲的聖地。東京的大相撲比賽在 1、5、9 月舉行，其他時間可以在附近逛相撲火鍋店和相撲主題街景。",
+      "hours": "比賽期間約 8:00–18:00；平日館內相撲博物館開放時間另計",
+      "price": "外觀免費；相撲比賽門票需另購",
+      "closed": "非比賽期間大多不開放入館",
+      "station": "JR 兩國站 西口步行約 2 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "相撲比賽日程每年公布，門票常很快賣完。這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "両国国技館"
+    },
+    {
+      "id": "teamlabplanets",
+      "name": "teamLab Planets 光之美術館",
+      "name_ja": "チームラボプラネッツ TOKYO DMM",
+      "ward": "江東區",
+      "area": "豐洲",
+      "categories": [
+        "博物館美術館"
+      ],
+      "summary": "要光著腳走進水裡和光影中的沉浸式數位藝術館，展期到 2027 年底。",
+      "hours": "8:00–22:00（年末年始縮短），最後入場閉館前 1 小時",
+      "price": "成人 ¥3,800（18 歲以上）",
+      "closed": "不定期",
+      "station": "百合海鷗號 新豐洲站 步行約 3 分",
+      "verified": "2026-12-14",
+      "confidence": "official",
+      "note": "要事先上網買指定時段的票；會走進及膝的水裡，建議穿可捲起的褲子。",
+      "source": "https://teamlab.art/zh-hant/e/planets",
+      "map_query": "チームラボプラネッツ TOKYO DMM"
+    },
+    {
+      "id": "toyosu",
+      "name": "豐洲市場",
+      "name_ja": "豊洲市場",
+      "ward": "江東區",
+      "area": "豐洲",
+      "categories": [
+        "美食",
+        "免費景點"
+      ],
+      "summary": "築地市場搬遷後的新市場，清晨可以從參觀走廊看鮪魚拍賣（需另外抽選），場內有很多壽司和海鮮丼店。",
+      "hours": "5:00–17:00（店家多在中午前營業）",
+      "price": "免費參觀",
+      "closed": "週三、週日、國定假日與不定休市日",
+      "station": "百合海鷗號 市場前站 步行約 3 分",
+      "verified": "2026-12-14",
+      "confidence": "official",
+      "note": "休市日店家幾乎都不開，出發前請查市場的營業日曆。",
+      "source": "https://www.gotokyo.org/jp/spot/1743/index.html",
+      "map_query": "豊洲市場"
+    },
+    {
+      "id": "kiyosumi",
+      "name": "清澄庭園",
+      "name_ja": "清澄庭園",
+      "ward": "江東區",
+      "area": "清澄白河",
+      "categories": [
+        "公園"
+      ],
+      "summary": "以踩石過池聞名的回遊式庭園，附近的清澄白河是東京的咖啡激戰區。",
+      "hours": "9:00–17:00（最後入園 16:30）",
+      "price": "一般 ¥150",
+      "closed": "年末年始",
+      "station": "半藏門線／大江戶線 清澄白河站 A3 出口步行約 3 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "清澄庭園"
+    },
+    {
+      "id": "togoshi",
+      "name": "戶越銀座商店街",
+      "name_ja": "戸越銀座商店街",
+      "ward": "品川區",
+      "area": "戶越",
+      "categories": [
+        "美食",
+        "購物",
+        "免費景點"
+      ],
+      "summary": "東京最長的商店街之一，約 1.3 公里，可以邊走邊吃可樂餅和各種小吃，感受在地生活。",
+      "hours": "多數店家約 10:00–20:00",
+      "price": "免費逛街",
+      "closed": "依店家而異",
+      "station": "東急池上線 戶越銀座站 出站就是",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "戸越銀座商店街"
+    },
+    {
+      "id": "meguroriver",
+      "name": "目黑川（中目黑）",
+      "name_ja": "目黒川",
+      "ward": "目黑區",
+      "area": "中目黑",
+      "categories": [
+        "公園",
+        "免費景點"
+      ],
+      "summary": "河道兩旁約 800 棵櫻花，3 月底到 4 月初是東京最熱門的夜櫻景點，平時沿岸有很多咖啡店和選物店。",
+      "hours": "全天開放",
+      "price": "免費",
+      "closed": "無",
+      "station": "日比谷線／東急東橫線 中目黑站 步行約 1 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "中目黒 目黒川"
+    },
+    {
+      "id": "haneda",
+      "name": "羽田機場第 3 航廈 展望台",
+      "name_ja": "羽田空港第3ターミナル 展望デッキ",
+      "ward": "大田區",
+      "area": "羽田機場",
+      "categories": [
+        "免費景點",
+        "展望台"
+      ],
+      "summary": "可以近距離看飛機起降，航廈裡還有江戶風格的「江戶小路」美食街，回國前提早到機場很好逛。",
+      "hours": "依航廈公告（大致清晨到深夜）",
+      "price": "免費",
+      "closed": "無休",
+      "station": "京急／東京單軌電車 羽田機場第 3 航廈站 直結",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "羽田空港第3ターミナル 展望デッキ"
+    },
+    {
+      "id": "gotokuji",
+      "name": "豪德寺",
+      "name_ja": "豪徳寺",
+      "ward": "世田谷區",
+      "area": "世田谷",
+      "categories": [
+        "寺廟神社",
+        "免費景點"
+      ],
+      "summary": "傳說中招財貓的發源地，寺裡擺滿了上千隻白色招財貓，非常好拍。",
+      "hours": "約 6:00–17:00（依季節調整）",
+      "price": "免費",
+      "closed": "無休",
+      "station": "小田急線 豪德寺站 步行約 10 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "豪徳寺"
+    },
+    {
+      "id": "shimokitazawa",
+      "name": "下北澤",
+      "name_ja": "下北沢",
+      "ward": "世田谷區",
+      "area": "下北澤",
+      "categories": [
+        "購物",
+        "美食"
+      ],
+      "summary": "古著店、二手唱片行和小劇場聚集的年輕街區，搭京王井之頭線從澀谷只要幾分鐘。",
+      "hours": "多數店家約 12:00–20:00",
+      "price": "免費逛街",
+      "closed": "依店家而異",
+      "station": "京王井之頭線／小田急線 下北澤站",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "下北沢駅"
+    },
+    {
+      "id": "nakano",
+      "name": "中野百老匯",
+      "name_ja": "中野ブロードウェイ",
+      "ward": "中野區",
+      "area": "中野",
+      "categories": [
+        "購物",
+        "動漫"
+      ],
+      "summary": "動漫、公仔、模型和古董玩具的寶庫，「まんだらけ」等二手店都在這棟大樓裡。",
+      "hours": "多數店家約 12:00–20:00",
+      "price": "免費逛街",
+      "closed": "依店家而異",
+      "station": "JR／東西線 中野站 北口步行約 5 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "中野ブロードウェイ"
+    },
+    {
+      "id": "koenji",
+      "name": "高圓寺",
+      "name_ja": "高円寺",
+      "ward": "杉並區",
+      "area": "高圓寺",
+      "categories": [
+        "購物",
+        "美食"
+      ],
+      "summary": "有很多古著店、居酒屋和小酒館的庶民街區，8 月底的「阿波舞」祭典非常熱鬧。",
+      "hours": "多數店家約 12:00–20:00",
+      "price": "免費逛街",
+      "closed": "依店家而異",
+      "station": "JR 中央線 高圓寺站",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "高円寺駅"
+    },
+    {
+      "id": "sunshine",
+      "name": "太陽城（Sunshine 60 展望台）",
+      "name_ja": "サンシャインシティ／サンシャイン60展望台 てんぼうパーク",
+      "ward": "豐島區",
+      "area": "池袋",
+      "categories": [
+        "購物",
+        "展望台",
+        "動漫"
+      ],
+      "summary": "池袋的大型商場，有寶可夢中心、水族館和 60 樓的展望台「てんぼうパーク」。",
+      "hours": "展望台 11:00–21:00（最後入場 20:00，依時期變動）",
+      "price": "展望台 一般 ¥700 起（依時期變動）",
+      "closed": "無休",
+      "station": "有樂町線 東池袋站 6、7 號出口步行約 3 分",
+      "verified": "2026-12-14",
+      "confidence": "official",
+      "note": "展望台價格依日期與活動變動，請以官網為準。",
+      "source": "https://www.gotokyo.org/jp/spot/447/index.html",
+      "map_query": "サンシャイン60展望台"
+    },
+    {
+      "id": "kyufurukawa",
+      "name": "舊古河庭園",
+      "name_ja": "旧古河庭園",
+      "ward": "北區",
+      "area": "王子・駒込",
+      "categories": [
+        "公園"
+      ],
+      "summary": "西洋館搭配玫瑰花園和日式庭園的特別組合，5 月和 10 月是玫瑰季。",
+      "hours": "9:00–17:00（最後入園 16:30）",
+      "price": "一般 ¥150（洋館參觀另收費）",
+      "closed": "年末年始",
+      "station": "南北線 西原站 步行約 7 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "旧古河庭園"
+    },
+    {
+      "id": "asukayama",
+      "name": "飛鳥山公園",
+      "name_ja": "飛鳥山公園",
+      "ward": "北區",
+      "area": "王子・駒込",
+      "categories": [
+        "公園",
+        "免費景點"
+      ],
+      "summary": "江戶時代就有名的賞櫻地，有免費的小單軌車「飛鳥山公園 Asukarugo」可以坐上山。",
+      "hours": "全天開放（單軌車約 10:00–16:00）",
+      "price": "免費",
+      "closed": "無",
+      "station": "JR 王子站 中央口步行約 1 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "飛鳥山公園"
+    },
+    {
+      "id": "toden",
+      "name": "都電荒川線（東京櫻電車）",
+      "name_ja": "都電荒川線（東京さくらトラム）",
+      "ward": "荒川區",
+      "area": "荒川",
+      "categories": [
+        "免費景點"
+      ],
+      "summary": "東京僅存的路面電車，從三之輪橋到早稻田，慢慢穿過住宅區，沿線可以順遊飛鳥山公園。",
+      "hours": "約 6:00–23:00",
+      "price": "單程 ¥170 左右（一日券約 ¥400）",
+      "closed": "無休",
+      "station": "起點 三之輪橋站（近日比谷線 三之輪站）",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "三ノ輪橋停留場"
+    },
+    {
+      "id": "daibutsu",
+      "name": "東京大佛（乘蓮寺）",
+      "name_ja": "東京大仏（乗蓮寺）",
+      "ward": "板橋區",
+      "area": "板橋",
+      "categories": [
+        "寺廟神社",
+        "免費景點"
+      ],
+      "summary": "高約 13 公尺的青銅大佛，是東京第三大佛像，人少安靜，適合想看不一樣景點的旅客。",
+      "hours": "約 9:00–17:00",
+      "price": "免費",
+      "closed": "無休",
+      "station": "三田線 西高島平站 步行約 20 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "東京大仏（乗蓮寺）"
+    },
+    {
+      "id": "harrypotter",
+      "name": "華納兄弟哈利波特影城",
+      "name_ja": "ワーナー ブラザース スタジオツアー東京 －メイキング・オブ・ハリー・ポッター",
+      "ward": "練馬區",
+      "area": "練馬",
+      "categories": [
+        "主題樂園",
+        "動漫"
+      ],
+      "summary": "用真實電影場景、服裝和道具做成的大型室內展館，可以走進大廳和斜角巷，至少預留半天。",
+      "hours": "依日期不同，請看官網開館日曆",
+      "price": "成人 ¥6,600 起（依時期變動）",
+      "closed": "依官網日曆",
+      "station": "西武豐島線 豐島園站 步行約 2 分",
+      "verified": "2026-12-14",
+      "confidence": "official",
+      "note": "熱門日期常賣完，建議提早在官網買票。",
+      "source": "https://www.wbstudiotour.jp/en/tickets/",
+      "map_query": "ワーナー ブラザース スタジオツアー東京"
+    },
+    {
+      "id": "nishiarai",
+      "name": "西新井大師",
+      "name_ja": "西新井大師",
+      "ward": "足立區",
+      "area": "西新井",
+      "categories": [
+        "寺廟神社",
+        "免費景點"
+      ],
+      "summary": "關東三大師之一，參道上有老字號的草團子店，新年參拜人潮很多。",
+      "hours": "約 6:00–20:00（依季節調整）",
+      "price": "免費",
+      "closed": "無休",
+      "station": "東武大師線 大師前站 步行約 5 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "西新井大師"
+    },
+    {
+      "id": "shibamata",
+      "name": "柴又帝釋天與參道",
+      "name_ja": "柴又帝釈天",
+      "ward": "葛飾區",
+      "area": "柴又",
+      "categories": [
+        "寺廟神社",
+        "美食"
+      ],
+      "summary": "電影《男人真命苦》的舞台，懷舊參道上有草糰子和仙貝老店，寺內的木雕非常精緻。",
+      "hours": "境內約 5:00–20:00；雕刻藝廊約 9:00–16:00",
+      "price": "境內免費；雕刻藝廊與庭園需付費",
+      "closed": "無休",
+      "station": "京成金町線 柴又站 步行約 3 分",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "柴又帝釈天"
+    },
+    {
+      "id": "kasai",
+      "name": "葛西臨海公園",
+      "name_ja": "葛西臨海公園",
+      "ward": "江戶川區",
+      "area": "葛西",
+      "categories": [
+        "公園",
+        "免費景點"
+      ],
+      "summary": "面向東京灣的大公園，有日本最大級的摩天輪、水族園和海灘，可以和迪士尼排在同一條京葉線上。",
+      "hours": "公園全天開放；摩天輪約 10:00–20:00",
+      "price": "公園免費；摩天輪約 ¥800、水族園另收費",
+      "closed": "公園無休；水族園週三休",
+      "station": "JR 京葉線 葛西臨海公園站",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "葛西臨海公園"
+    },
+    {
+      "id": "yomiuriland",
+      "name": "讀賣樂園",
+      "name_ja": "よみうりランド",
+      "ward": "稻城市",
+      "area": "稻城（多摩）",
+      "categories": [
+        "主題樂園"
+      ],
+      "summary": "在稻城市山丘上的遊樂園，有雲霄飛車、體驗做東西的主題區「Goodjoba!!（グッジョバ）」等設施，冬天的燈光秀很有名。從新宿搭京王線約 25 分。",
+      "hours": "依季節變動，請看官網",
+      "price": "入園 一般 ¥1,800（搭遊樂設施另購一日券）",
+      "closed": "不定休",
+      "station": "京王相模原線 京王よみうりランド站，轉空中纜車約 5–10 分",
+      "verified": "2026-12-14",
+      "confidence": "official",
+      "note": "營業時間每天不同；入園費不含遊樂設施。",
+      "source": "https://www.gotokyo.org/jp/spot/286/index.html",
+      "map_query": "よみうりランド"
+    },
+    {
+      "id": "pokepark",
+      "name": "寶可夢公園 關東（PokéPark KANTO）",
+      "name_ja": "ポケパーク カントー",
+      "ward": "稻城市",
+      "area": "稻城（多摩）",
+      "categories": [
+        "主題樂園",
+        "動漫"
+      ],
+      "summary": "2026 年 2 月在讀賣樂園內開幕，是寶可夢第一個戶外常設設施，可以在森林裡遇見寶可夢。",
+      "hours": "依預約時段",
+      "price": "城鎮通行證 ¥4,700 起、訓練家通行證 ¥7,900 起（依日期變動，含讀賣樂園入園）",
+      "closed": "依官網",
+      "station": "京王よみうりランド站，轉空中纜車約 10 分",
+      "verified": "2026-12-14",
+      "confidence": "secondary",
+      "note": "一定要事先在官網抽選或搶票，現場買不到；票價取自旅遊網站整理。",
+      "source": "https://matcha-jp.com/jp/25445",
+      "map_query": "ポケパーク カントー"
+    },
+    {
+      "id": "hanabiyori",
+      "name": "HANA・BIYORI 花日和",
+      "name_ja": "HANA・BIYORI",
+      "ward": "稻城市",
+      "area": "稻城（多摩）",
+      "categories": [
+        "公園",
+        "博物館美術館"
+      ],
+      "summary": "讀賣樂園旁的室內花園，結合花卉和數位光影投影，下雨天也能去。",
+      "hours": "依季節變動，請看官網",
+      "price": "需購票，價格請看官網",
+      "closed": "不定休",
+      "station": "京王よみうりランド站，轉空中纜車",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "HANA・BIYORI"
+    },
+    {
+      "id": "okawara",
+      "name": "大河原邦男 機器人人孔蓋巡禮",
+      "name_ja": "大河原邦男 マンホール・モニュメント",
+      "ward": "稻城市",
+      "area": "稻城（多摩）",
+      "categories": [
+        "免費景點",
+        "動漫"
+      ],
+      "summary": "稻城市是《機動戰士鋼彈》機械設計師大河原邦男的家鄉，市內有鋼彈、薩克、裝甲騎兵、Yatterwan 的人孔蓋和雕像，可以邊散步邊找。",
+      "hours": "全天（市公所內展示依辦公時間）",
+      "price": "免費",
+      "closed": "無",
+      "station": "JR 南武線 南多摩站、稻城長沼站一帶",
+      "verified": "2026-12-14",
+      "confidence": "secondary",
+      "note": "設置地點可參考稻城市散步路線地圖。",
+      "source": "https://www.navitime.co.jp/walkingcourse/131025/",
+      "map_query": "稲城市役所"
+    },
+    {
+      "id": "giantstown",
+      "name": "東京巨人城 球場",
+      "name_ja": "ジャイアンツタウンスタジアム",
+      "ward": "稻城市",
+      "area": "稻城（多摩）",
+      "categories": [
+        "免費景點"
+      ],
+      "summary": "讀賣巨人二軍的新主場，2025 年在稻城市開幕，比一軍便宜又近距離，喜歡棒球的人可以排看看。",
+      "hours": "比賽日才開放",
+      "price": "二軍比賽門票需另購",
+      "closed": "非比賽日",
+      "station": "京王よみうりランド站 一帶（步行或接駁，依當日公告）",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "ジャイアンツタウンスタジアム"
+    },
+    {
+      "id": "inaginashi",
+      "name": "稻城梨",
+      "name_ja": "稲城の梨",
+      "ward": "稻城市",
+      "area": "稻城（多摩）",
+      "categories": [
+        "美食"
+      ],
+      "summary": "稻城是東京有名的水梨產地，8 月到 9 月間沿著路邊有很多農家直賣所，夏天去才吃得到。",
+      "hours": "8 月中至 9 月底左右（依年份）",
+      "price": "依農家而異",
+      "closed": "季節外沒有",
+      "station": "JR 南武線 稻城長沼站、矢野口站一帶",
+      "verified": "2026-12-14",
+      "confidence": "unverified",
+      "note": "這筆資料由 Claude 依既有資料整理，還沒逐一對照官網，營業時間與價格出發前請點 Google 地圖或官網再確認。",
+      "source": "",
+      "map_query": "稲城 梨 直売所"
+    }
+  ],
+  "wards": [
+    {
+      "name": "千代田區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "中央區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "港區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "新宿區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "文京區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "台東區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "墨田區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "江東區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "品川區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "目黑區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "大田區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "世田谷區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "澀谷區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "中野區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "杉並區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "豐島區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "北區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "荒川區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "板橋區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "練馬區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "足立區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "葛飾區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "江戶川區",
+      "group": "東京 23 區"
+    },
+    {
+      "name": "稻城市",
+      "group": "多摩地區（不屬於 23 區）"
+    },
+    {
+      "name": "千葉縣浦安市",
+      "group": "東京以外"
     }
   ]
 }

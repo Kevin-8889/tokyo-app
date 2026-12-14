@@ -1,0 +1,565 @@
+{
+  "說明": "東京旅遊達人 車站與路線導覽。路線圖是本網站自己畫的簡化示意，只列主要車站；官方路線圖有著作權，請點連結看官方版本。",
+  "updated": "2026-12-14",
+  "sections": [
+    {
+      "id": "basics",
+      "title": "在大車站不迷路的 6 個習慣",
+      "intro": "新宿站和東京站都有好幾個鐵路公司、上百個出口。記住這幾招，比背出口更有用。",
+      "items": [
+        {
+          "title": "1. 先決定「出口名」，再進站",
+          "body": "出發前在 Google 地圖查目的地，看路線說明裡寫的出口名稱（例如「新宿站 南口」「東京站 丸之內北口」），把它記下來或截圖。下車後只跟著這個出口名走。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://media.jreast.co.jp/articles/337"
+        },
+        {
+          "title": "2. 跟著黃色的「出口」指標",
+          "body": "日本車站的指標大多用黃色底表示出口（出口＝でぐち），綠色或其他顏色常是轉乘（乗り換え＝のりかえ）。地鐵出口有編號，例如 A1、B13，越接近地面編號越清楚。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": ""
+        },
+        {
+          "title": "3. 分清楚「哪一家」的改札口",
+          "body": "同一個車站名，JR、地鐵、私鐵（京王、小田急等）的改札口是分開的。用 Suica／PASMO 出 JR 改札後，要再進另一家公司的改札才能搭車。看指標上的公司名稱和路線顏色。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-shinjuku/article-a0001085/"
+        },
+        {
+          "title": "4. 地鐵看「顏色＋英文字母」",
+          "body": "東京地鐵每條線有自己的顏色和一個英文字母，車站也有編號，例如 G09＝銀座線第 9 站（銀座）。記代號比記日文站名簡單。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html"
+        },
+        {
+          "title": "5. 迷路就找「構內圖」或站務員",
+          "body": "每個大車站都貼有車站平面圖（構内図＝こうないず）。看不懂時，把手機上的出口名截圖給站務員看，指著說「ここ、どこですか？」（這裡在哪？）。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": ""
+        },
+        {
+          "title": "6. 尖峰時段多留 15 分鐘",
+          "body": "早上 7:30–9:30、傍晚 17:30–19:30 人潮最多，轉乘時間要抓寬一點，帶大行李最好避開。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "shinjuku",
+      "title": "新宿車站：出口辨認",
+      "intro": "每天數百萬人進出、號稱「新宿迷宮」。先搞懂東西南三個方向，再記住京王線和京王新線不是同一個月台。",
+      "items": [
+        {
+          "title": "東口（歌舞伎町、新宿三丁目方向）",
+          "body": "JR 的「東口」和「中央東口」都通到東側。出站是新宿三丁目、伊勢丹、歌舞伎町和哥吉拉頭像一帶。搭地鐵丸之內線的話，A8 出口最靠近 JR 東口。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://media.jreast.co.jp/articles/337",
+          "tip": "JR 東口外的派出所（新宿 LUMINE EST 一樓）是常見的會合點。"
+        },
+        {
+          "title": "西口（都廳、高樓區、京王線、小田急線）",
+          "body": "西口是京王線、小田急線的進出口，也是走去東京都廳、西新宿高樓區的方向；大江戶線請在「都廳前」站下車最近。西口一帶正在大規模改建，2026 年 4 月 7 日起站前廣場的通道又改了，會有臨時階段和繞路。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.shinjuku-kojiinfo.metro.tokyo.lg.jp/pdf/news_20260319.pdf",
+          "tip": "工程期間通道常常改，現場請以臨時指標為準。"
+        },
+        {
+          "title": "南口・新南口（Busta 新宿、新宿御苑方向）",
+          "body": "南口在甲州街道旁；新南改札出去是高速巴士總站「Busta 新宿」、NEWoMan 和高島屋。往新宿御苑可以從新南口走約 10 分鐘，或改搭丸之內線到「新宿御苑前」站。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-shinjuku/article-a0001085/",
+          "tip": "去機場或外縣市的高速巴士，都在 Busta 新宿 4 樓搭。"
+        },
+        {
+          "title": "東西自由通路（不用進站就能穿越）",
+          "body": "2020 年開通的 JR 東西自由通路，讓人不用刷卡進站就能從西口走到東口。從京王線、小田急線下車要去東口，就走這條通路，不必繞地面。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://media.jreast.co.jp/articles/337"
+        },
+        {
+          "title": "京王線 vs 京王新線（最容易搞錯）",
+          "body": "京王線新宿站在西口地下，靠近京王百貨店。京王新線新宿站在更深的地下，要從「京王新線口」進出，從甲州街道那一側走，離 JR 有點距離。京王新線列車會直通都營新宿線（往市谷、神保町、九段下），停初台、幡谷這些京王線不停的站。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://crexgroup.com/ja/travel/transportation/keio-railway-guide/",
+          "tip": "看車票或轉乘 App 上寫的是「京王線」還是「京王新線」，月台不一樣。"
+        },
+        {
+          "title": "西武新宿線是另一個車站",
+          "body": "「西武新宿站」不在新宿站裡面，在歌舞伎町北邊，從 JR 東口走過去約 5 分鐘。地鐵副都心線、新宿線要轉乘也可以用地下通路到「新宿三丁目站」。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "tokyo",
+      "title": "東京車站：出口辨認",
+      "intro": "一句話記住：紅磚站舍在丸之內側（西），新幹線主要改札和高速巴士在八重洲側（東）。",
+      "items": [
+        {
+          "title": "丸之內側（皇居、紅磚站舍方向）",
+          "body": "出口有丸之內北口、丸之內中央口、丸之內南口，以及地下的丸之內地下北口、中央口、南口。出去是紅磚站舍、東京車站飯店、丸之內辦公大樓，往皇居走約 10–15 分鐘。地鐵丸之內線也在這一側。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://ekitan.com/transit/article/station/tokyo",
+          "tip": "想拍紅磚站舍全景，從丸之內中央口出去走到站前廣場。"
+        },
+        {
+          "title": "八重洲側（新幹線、百貨、高速巴士方向）",
+          "body": "出口有八重洲北口、八重洲中央口、八重洲南口等。這一側有大丸百貨、東京車站一番街（拉麵街、動漫角色街），以及高速巴士總站「巴士總站東京八重洲」。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://ekitan.com/transit/article/station/tokyo"
+        },
+        {
+          "title": "新幹線改札",
+          "body": "新幹線主要在八重洲側進出，北邊的「日本橋口」也有新幹線專用改札。東海道新幹線（往名古屋、京都、大阪）和東北・北陸新幹線（往仙台、金澤等）的改札是分開的，看指標上的顏色和路線名。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://ekitan.com/transit/article/station/tokyo"
+        },
+        {
+          "title": "去迪士尼的京葉線：預留 15–20 分鐘",
+          "body": "京葉線月台在地下 4 樓、車站最南邊，從新幹線或山手線月台走過去要搭好幾段電扶梯和電動走道，JR 官方的轉乘標準時間是 20 分鐘。看「京葉線」紅色指標一直走就對了。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.jreast.co.jp/en/estation/stations/1039.html",
+          "tip": "京葉線月台其實比較接近有樂町站，從有樂町走過去也是一個選擇。"
+        },
+        {
+          "title": "會合點「銀之鈴」",
+          "body": "在地下 1 樓、八重洲地下中央口附近的改札內，旁邊是 GRANSTA 美食街。約朋友在東京站碰面，說「銀の鈴（ぎんのすず）」大家都知道。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://media.jreast.co.jp/articles/498"
+        },
+        {
+          "title": "轉地鐵：大手町站和二重橋前站",
+          "body": "東京站的丸之內側地下通道可以走到地鐵「大手町站」（丸之內線、東西線、千代田線、半藏門線、三田線）和「二重橋前站」（千代田線），下雨天不用出地面。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "metro",
+      "title": "東京地鐵與都營地鐵路線（簡化示意）",
+      "intro": "東京有兩家地鐵公司：東京 Metro（9 條線）和都營地鐵（4 條線），Suica／PASMO 都能搭。下面只列觀光客常用的車站，完整路線請點官方路線圖。",
+      "items": [
+        {
+          "title": "官方路線圖（繁體中文）",
+          "body": "東京 Metro 官網有繁體中文路線圖，可以下載 PDF 存在手機裡，沒網路也能看。東京觀光官網也有地鐵搭乘教學。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "links": [
+            {
+              "label": "東京 Metro 路線圖",
+              "url": "https://www.tokyometro.jp/tcn/subwaymap/index.html"
+            },
+            {
+              "label": "東京觀光官網：搭地鐵",
+              "url": "https://www.gotokyo.org/tc/plan/getting-around/subways/index.html"
+            }
+          ]
+        },
+        {
+          "title": "銀座線",
+          "body": "東京最老的地鐵，串起澀谷、銀座、上野、淺草，觀光最常用。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "code": "G",
+          "color": "#F39700",
+          "ja": "銀座線",
+          "stops": [
+            "澀谷",
+            "表參道",
+            "赤坂見附",
+            "新橋",
+            "銀座",
+            "日本橋",
+            "上野",
+            "淺草"
+          ]
+        },
+        {
+          "title": "丸之內線",
+          "body": "連接池袋、東京車站、銀座和新宿，車廂是紅色的。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "code": "M",
+          "color": "#E60012",
+          "ja": "丸ノ内線",
+          "stops": [
+            "池袋",
+            "後樂園",
+            "御茶之水",
+            "東京",
+            "銀座",
+            "霞關",
+            "四谷",
+            "新宿三丁目",
+            "新宿",
+            "荻窪"
+          ]
+        },
+        {
+          "title": "日比谷線",
+          "body": "去六本木、築地、秋葉原很方便；神谷町站最近東京鐵塔和麻布台之丘。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "code": "H",
+          "color": "#9CAEB7",
+          "ja": "日比谷線",
+          "stops": [
+            "中目黑",
+            "惠比壽",
+            "六本木",
+            "神谷町",
+            "銀座",
+            "築地",
+            "秋葉原",
+            "上野",
+            "北千住"
+          ]
+        },
+        {
+          "title": "東西線",
+          "body": "東西向貫穿市中心，中野百老匯就在起點中野站。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "code": "T",
+          "color": "#00A7DB",
+          "ja": "東西線",
+          "stops": [
+            "中野",
+            "高田馬場",
+            "飯田橋",
+            "九段下",
+            "大手町",
+            "日本橋",
+            "門前仲町",
+            "西船橋"
+          ]
+        },
+        {
+          "title": "千代田線",
+          "body": "去原宿、表參道，或從大手町轉車都會用到。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "code": "C",
+          "color": "#009944",
+          "ja": "千代田線",
+          "stops": [
+            "代代木上原",
+            "明治神宮前〈原宿〉",
+            "表參道",
+            "國會議事堂前",
+            "大手町",
+            "新御茶之水",
+            "根津",
+            "北千住"
+          ]
+        },
+        {
+          "title": "有樂町線",
+          "body": "去豐洲（teamLab）和月島文字燒街；東池袋站最近太陽城。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "code": "Y",
+          "color": "#C1A470",
+          "ja": "有楽町線",
+          "stops": [
+            "池袋",
+            "東池袋",
+            "飯田橋",
+            "有樂町",
+            "銀座一丁目",
+            "月島",
+            "豐洲",
+            "新木場"
+          ]
+        },
+        {
+          "title": "半藏門線",
+          "body": "從澀谷直達晴空塔所在的押上站。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "code": "Z",
+          "color": "#8F76D6",
+          "ja": "半蔵門線",
+          "stops": [
+            "澀谷",
+            "表參道",
+            "永田町",
+            "九段下",
+            "大手町",
+            "三越前",
+            "清澄白河",
+            "錦糸町",
+            "押上〈晴空塔前〉"
+          ]
+        },
+        {
+          "title": "南北線",
+          "body": "去東京巨蛋（後樂園）、舊古河庭園（西原）和飛鳥山公園（王子）。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "code": "N",
+          "color": "#00ADA9",
+          "ja": "南北線",
+          "stops": [
+            "目黑",
+            "白金台",
+            "六本木一丁目",
+            "溜池山王",
+            "永田町",
+            "四谷",
+            "後樂園",
+            "東大前",
+            "王子",
+            "赤羽岩淵"
+          ]
+        },
+        {
+          "title": "副都心線",
+          "body": "池袋、新宿、原宿、澀谷一條線串起來，逛街族最愛。",
+          "verified": "2026-12-14",
+          "confidence": "official",
+          "source": "https://www.tokyometro.jp/tcn/subwaymap/index.html",
+          "code": "F",
+          "color": "#9C5E31",
+          "ja": "副都心線",
+          "stops": [
+            "池袋",
+            "新宿三丁目",
+            "北參道",
+            "明治神宮前〈原宿〉",
+            "澀谷"
+          ]
+        },
+        {
+          "title": "都營淺草線",
+          "body": "有直通列車往羽田機場（京急）和成田機場（京成），帶行李很方便。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": "",
+          "code": "A",
+          "color": "#E85298",
+          "ja": "都営浅草線",
+          "stops": [
+            "五反田",
+            "泉岳寺",
+            "新橋",
+            "東銀座",
+            "日本橋",
+            "淺草橋",
+            "淺草",
+            "押上"
+          ]
+        },
+        {
+          "title": "都營三田線",
+          "body": "往東京巨蛋（水道橋）和東京大佛（西高島平）。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": "",
+          "code": "I",
+          "color": "#0079C2",
+          "ja": "都営三田線",
+          "stops": [
+            "目黑",
+            "三田",
+            "日比谷",
+            "大手町",
+            "神保町",
+            "水道橋",
+            "巢鴨",
+            "西高島平"
+          ]
+        },
+        {
+          "title": "都營新宿線",
+          "body": "和京王新線直通，從京王線沿線可以不換車到神保町。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": "",
+          "code": "S",
+          "color": "#6CBB5A",
+          "ja": "都営新宿線",
+          "stops": [
+            "新宿",
+            "市谷",
+            "九段下",
+            "神保町",
+            "馬喰橫山",
+            "森下",
+            "本八幡"
+          ]
+        },
+        {
+          "title": "都營大江戶線",
+          "body": "繞市中心一圈的環狀線，月台很深，轉乘要多走幾分鐘。去都廳、六本木、築地、兩國（江戶東京博物館）。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": "",
+          "code": "E",
+          "color": "#B6007A",
+          "ja": "都営大江戸線",
+          "stops": [
+            "都廳前",
+            "新宿",
+            "代代木",
+            "六本木",
+            "大門",
+            "築地市場",
+            "月島",
+            "清澄白河",
+            "兩國",
+            "上野御徒町",
+            "飯田橋"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keio",
+      "title": "京王線路線（簡化示意）",
+      "intro": "京王電鐵從新宿和澀谷往東京西邊的多摩地區走，去稻城市（讀賣樂園）、高尾山、下北澤、吉祥寺都靠它。Suica／PASMO 可以直接搭。",
+      "items": [
+        {
+          "title": "官方路線圖",
+          "body": "京王電鐵官網有路線圖和中文版乘車指南，請在官網首頁找「路線図」或「Language」。本頁只是簡化示意，班次種類（特急、準特急、急行）停靠站不同，搭車前用轉乘 App 確認。",
+          "verified": "2026-12-14",
+          "confidence": "unverified",
+          "source": "https://www.keio.co.jp/",
+          "links": [
+            {
+              "label": "京王電鐵官網",
+              "url": "https://www.keio.co.jp/"
+            }
+          ]
+        },
+        {
+          "title": "京王線（主線）",
+          "body": "從新宿往西的主幹線。去稻城市要在「調布」轉相模原線（很多特急會直通，不用換車）。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://crexgroup.com/ja/travel/transportation/keio-railway-guide/",
+          "code": "KO",
+          "color": "#C8006B",
+          "ja": "京王線",
+          "stops": [
+            "新宿",
+            "笹塚",
+            "明大前",
+            "千歲烏山",
+            "調布",
+            "府中",
+            "聖蹟櫻丘",
+            "高幡不動",
+            "北野",
+            "京王八王子"
+          ]
+        },
+        {
+          "title": "相模原線（往稻城市）",
+          "body": "稻城市的車站就在這條線上：京王よみうりランド站（轉空中纜車去讀賣樂園、寶可夢公園）、稻城站、若葉台站。從新宿約 25–30 分鐘。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://crexgroup.com/ja/travel/transportation/keio-railway-guide/",
+          "code": "KO",
+          "color": "#C8006B",
+          "ja": "相模原線",
+          "stops": [
+            "調布",
+            "京王多摩川",
+            "京王稻田堤",
+            "京王よみうりランド",
+            "稻城",
+            "若葉台",
+            "京王永山",
+            "京王多摩中心",
+            "南大澤",
+            "橋本"
+          ]
+        },
+        {
+          "title": "高尾線（往高尾山）",
+          "body": "登高尾山就搭到終點「高尾山口」，從新宿有直達的特急，約 50 分鐘。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://crexgroup.com/ja/travel/transportation/keio-railway-guide/",
+          "code": "KO",
+          "color": "#C8006B",
+          "ja": "高尾線",
+          "stops": [
+            "北野",
+            "京王片倉",
+            "狹間",
+            "高尾",
+            "高尾山口"
+          ]
+        },
+        {
+          "title": "京王新線",
+          "body": "和京王線平行，月台在新宿站更深的地下，會直通都營新宿線。初台、幡谷只有新線會停。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://crexgroup.com/ja/travel/transportation/keio-railway-guide/",
+          "code": "KO",
+          "color": "#C8006B",
+          "ja": "京王新線",
+          "stops": [
+            "新線新宿",
+            "初台",
+            "幡谷",
+            "笹塚"
+          ]
+        },
+        {
+          "title": "井之頭線",
+          "body": "從澀谷去下北澤、吉祥寺（井之頭公園）的線，和京王線在明大前站交會。",
+          "verified": "2026-12-14",
+          "confidence": "secondary",
+          "source": "https://crexgroup.com/ja/travel/transportation/keio-railway-guide/",
+          "code": "IN",
+          "color": "#1F2C8F",
+          "ja": "井の頭線",
+          "stops": [
+            "澀谷",
+            "神泉",
+            "駒場東大前",
+            "下北澤",
+            "明大前",
+            "永福町",
+            "井之頭公園",
+            "吉祥寺"
+          ]
+        }
+      ]
+    }
+  ]
+}
